@@ -35,7 +35,7 @@
   .card h2{margin:0 0 2px;font-size:1.15rem}
   .tag{display:inline-block;font-size:.78rem;font-weight:600;color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
   .t1{background:var(--accent)} .t2{background:var(--accent2)}
-  .t3{background:#059669} .t4{background:#d97706} .t5{background:#7c3aed} .t6{background:#dc2626} .t7{background:#0891b2} .t8{background:#ea580c} .t9{background:#0284c7} .t10{background:#4f46e5} .t11{background:#0d9488}
+  .t3{background:#059669} .t4{background:#d97706} .t5{background:#7c3aed} .t6{background:#dc2626} .t7{background:#0891b2} .t8{background:#ea580c} .t9{background:#0284c7} .t10{background:#4f46e5} .t11{background:#0d9488} .t12{background:#3b82f6} .t13{background:#0284c7}
   .player{position:relative;width:100%;max-width:300px;margin:10px auto;aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden}
   .player iframe,.player div{position:absolute;inset:0;width:100%;height:100%;border:0}
   .btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
@@ -52,6 +52,8 @@
   .p9 button.on{background:#0284c7;border-color:#0284c7}
   .p10 button.on{background:#4f46e5;border-color:#4f46e5}
   .p11 button.on{background:#0d9488;border-color:#0d9488}
+  .p12 button.on{background:#3b82f6;border-color:#3b82f6}
+  .p13 button.on{background:#0284c7;border-color:#0284c7}
   .text{display:none;margin-top:12px;padding:12px;border-left:4px solid var(--accent);background:var(--bg);border-radius:8px}
   .p2 .text{border-left-color:var(--accent2)}
   .p3 .text{border-left-color:#059669}
@@ -63,6 +65,8 @@
   .p9 .text{border-left-color:#0284c7}
   .p10 .text{border-left-color:#4f46e5}
   .p11 .text{border-left-color:#0d9488}
+  .p12 .text{border-left-color:#3b82f6}
+  .p13 .text{border-left-color:#0284c7}
   .text.show{display:block}
   .text p{margin:4px 0;font-size:1.02rem}
   .text em{color:var(--muted);font-size:.88rem}
@@ -72,7 +76,7 @@
 <body>
 <div class="wrap">
   <a class="back" href="index.html">← Derslere dön</a>
-  <h1>Video Dersler · İzle ve tekrar et</h1>
+  <h1>Video Dersler · İzle ve Tekrar Et</h1>
   <p class="sub">Fransızca diyalog videoları. Sadece izle, dinle ve tekrar et.</p>
 
   <ol class="steps">
@@ -91,6 +95,10 @@
       <a class="toc-item" href="#sec-ipek">
         <span class="tag t2">V2</span>
         <div class="info"><b>İpek – Le soir</b><small>Ma journée</small></div>
+      </a>
+      <a class="toc-item" href="#sec-maison">
+        <span class="tag t12">V?</span>
+        <div class="info"><b>Ma maison</b><small>Ma journée</small></div>
       </a>
       <a class="toc-item" href="#sec-aimer1">
         <span class="tag t3">V3</span>
@@ -127,6 +135,10 @@
       <a class="toc-item" href="#sec-weekend">
         <span class="tag t11">V11</span>
         <div class="info"><b>Le week-end</b><small>Loisirs</small></div>
+      </a>
+      <a class="toc-item" href="#sec-meteo">
+        <span class="tag t13">V?</span>
+        <div class="info"><b>Quel temps fait-il ?</b><small>Hava durumu</small></div>
       </a>
     </div>
   </div>
@@ -167,6 +179,26 @@
         <p>Salut ! Moi, c'est İpek.</p>
         <p>Le soir, je fais mes devoirs.</p>
         <p>Je me couche à neuf heures.</p>
+        <em>Metni videoyla birlikte yüksek sesle söyle.</em>
+      </div>
+    </section>
+
+    <!-- MA MAISON (Boş satır / not) -->
+    <!-- ma-maison: video kimliği bekleniyor -->
+    <section class="card p12" id="sec-maison">
+      <span class="tag t12">Video ?</span>
+      <h2>Ma maison · Evim</h2>
+      <div class="player"><div style="display:flex;align-items:center;justify-content:center;height:100%;color:#fff;background:#222;font-size:0.85rem;text-align:center;padding:10px;">VIDEO_ID_BEKLENIYOR</div></div>
+      <div class="btns">
+        <button disabled>↺ Baştan izle</button>
+        <button disabled>🐢 Yavaş (0.5x)</button>
+        <button disabled>🔁 Tekrar modu</button>
+        <button data-p="maison" data-act="text">📝 Metni göster</button>
+      </div>
+      <div class="text" id="text-maison">
+        <p>Où est le chat ?</p>
+        <p>Il est sur le canapé.</p>
+        <p>Et le ballon ?</p>
         <em>Metni videoyla birlikte yüksek sesle söyle.</em>
       </div>
     </section>
@@ -368,6 +400,29 @@
         <p>İpek : C'est super ! Tu aimes le cinéma ?</p>
         <p>Mehmet : Oui, j'adore regarder des films !</p>
         <em>Metni videoyla birlikte yüksek sesle söyle.</em>
+      </div>
+    </section>
+  </div>
+
+  <!-- YENİ BÖLÜM: HAVA DURUMU -->
+  <h2 style="margin:28px 0 6px;font-size:1.2rem;color:#0284c7">🌧️ Quel temps fait-il ? · Hava durumu</h2>
+  <div class="grid">
+    <!-- METEO (VIDEO_ID_BEKLENIYOR) -->
+    <!-- VIDEO_ID_BEKLENIYOR -->
+    <section class="card p13" id="sec-meteo">
+      <span class="tag t13">Video ?</span>
+      <h2>Quel temps fait-il ? · Hava durumu</h2>
+      <div class="player"><div style="display:flex;align-items:center;justify-content:center;height:100%;color:#fff;background:#222;font-size:0.85rem;text-align:center;padding:10px;">VIDEO_ID_BEKLENIYOR</div></div>
+      <div class="btns">
+        <button disabled>↺ Baştan izle</button>
+        <button disabled>🐢 Yavaş (0.5x)</button>
+        <button disabled>🔁 Tekrar modu</button>
+        <button data-p="meteo" data-act="text">📝 Metni göster</button>
+      </div>
+      <div class="text" id="text-meteo">
+        <p>Il fait beau.</p>
+        <p>Il pleut.</p>
+        <em>Video gelince metin eklenecektir.</em>
       </div>
     </section>
   </div>

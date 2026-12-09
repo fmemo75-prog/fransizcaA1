@@ -72,6 +72,7 @@
 <a class="lesson" href="a1-03-sayilar.html"><div class="no">3</div><div><b>Les nombres 0-10 · Sayılar ve selamlaşma</b><span>zéro … dix, Comme ci comme ça, À demain</span></div></a>
 <a class="lesson" href="a1-04-yas.html"><div class="no">4</div><div><b>Quel âge as-tu ? · Yaşı sormak</b><span>avoir, J'ai … ans, 11-60 arası sayılar, tu / vous</span></div></a>
 <a class="lesson" href="a1-05-etre.html"><div class="no">5</div><div><b>Être ve uyruklar · Olmak fiili</b><span>je suis, tu es, il est… · turc / turque, français / française · Je ne suis pas…</span></div></a>
+<a class="lesson" href="a1-video-journee.html"><div class="no">V</div><div><b>Video dersler · İzle ve tekrar et</b><span>Ma journée · Aimer · Sport · Restoran · Alışveriş · Ulaşım · Tatilde · Sağlık · Hafta sonu · 11 video</span></div></a>
 <a class="lesson" href="a1-06-tekrar.html"><div class="no">6</div><div><b>Genel tekrar · Ünite 1</b><span>Bonjour · Ça va ? · je m'appelle · J'ai … ans · sayılar · tanıdık kelimeler</span></div></a>
 </div>
 </div>
@@ -122,14 +123,6 @@
 </div>
 </div>
 
-<div class="card" id="video-bolumu" style="border-left-color:var(--red)">
-<h2>Video Bölümü · İzle ve Tekrar Et</h2>
-<p style="margin:0;font-size:14px">Fransızca diyalog ve telaffuz videoları ile dinleme ve tekrar çalışmaları.</p>
-<div class="lessons">
-<a class="lesson" href="a1-video-journee.html"><div class="no">V</div><div><b>Video Dersler · İzle ve tekrar et</b><span>Ma journée · Aimer · Sport · Restaurant · Magasin · Ulaşım · Tatilde · 9 video</span></div></a>
-</div>
-</div>
-
 <div class="card" style="border-left-color:#25d366">
 <h2>İletişim</h2>
 <p style="margin:0;font-size:14px">Soru, öneri ya da düzeltme için yazabilirsiniz.</p>
@@ -144,6 +137,7 @@
 <script>
 (function(){
 var cs=document.querySelectorAll('.ucard');
+var hash=location.hash;
 function open(n,scroll){
   cs.forEach(function(c){var on=c.getAttribute('data-u')===n&&c.getAttribute('aria-expanded')!=='true';c.setAttribute('aria-expanded',on?'true':'false')});
   document.querySelectorAll('.upanel').forEach(function(p){p.hidden=true});
