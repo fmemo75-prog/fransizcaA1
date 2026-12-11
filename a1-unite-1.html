@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fransızca A1 · Ünite 1: Selamlaşma, Tanışma ve Sayılar | Fatih Mehmet CANITEZ</title>
+<link rel="stylesheet" href="ders.css">
+<style>
+html{scroll-behavior:smooth}
+.toc{display:grid;gap:10px;margin-top:12px}
+.toc a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--dark);border:1px solid #e3e8ef;border-radius:14px;padding:10px 14px;background:#fff;transition:border-color .15s,background .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--blue);background:#f0faff;outline:none}
+.toc .badge{background:var(--fr);color:#fff;border-radius:10px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.toc b{display:block;font-size:15px;color:var(--fr)}
+.toc span{display:block;font-size:13px;color:#666}
+
+.unit-banner{background:linear-gradient(135deg,#002395,#1f47b5);color:#fff;border-radius:18px;padding:18px 20px;margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.unit-banner small{display:block;color:var(--gold);font-weight:700;letter-spacing:.4px}
+.unit-banner h2{margin:2px 0 0;font-size:21px;color:#fff}
+.unit-banner .top-link{color:#fff;text-decoration:none;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.45);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.unit-banner .top-link:hover{background:rgba(255,255,255,.15)}
+
+.video-box{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;background:#000}
+.video-box iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.dlg-box{background:#f8f9fa;border-left:4px solid var(--fr);padding:12px 15px;border-radius:8px;margin-top:14px}
+.dlg-box p{margin:6px 0}
+.dlg-box small{color:#555}
+.hint ul{margin:6px 0 0;padding-left:20px}
+
+.qbar{height:8px;background:#e3e8ef;border-radius:8px;overflow:hidden;margin-top:12px}
+.qbar i{display:block;height:100%;background:#27ae60;width:0;transition:width .3s}
+.qfb{min-height:24px;font-weight:600;margin-top:10px}
+
+#ws-targets{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ws-t{padding:5px 12px;border-radius:999px;background:#e8f1ff;border:1.5px solid #002395;font-weight:700;color:#002395;font-size:14px;min-width:78px;text-align:center;font-family:inherit}
+.ws-t.hint{background:#fff6cf;border-color:#d4a017;color:#7a5d00}
+.ws-t.done{background:#e6f7ec;border-color:#27ae60;color:#1e8449;cursor:pointer}
+#ws-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:440px;margin:12px auto;user-select:none;-webkit-user-select:none;touch-action:none}
+.ws-c{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#f7f9fc;border:1px solid #c9d3ea;border-radius:6px;font-weight:700;font-size:clamp(14px,4.4vw,20px);color:#2c3e50;cursor:pointer}
+.ws-c.sel{background:#ffe066;border-color:#d4a017}
+.ws-c.f0{background:#ffd6d6;border-color:#e74c3c}
+.ws-c.f1{background:#d6e6ff;border-color:#002395}
+.ws-c.f2{background:#d9f5e3;border-color:#27ae60}
+.ws-c.f3{background:#fff0b3;border-color:#d4a017}
+.ws-c.f4{background:#ead9ff;border-color:#8e44ad}
+.ws-c.f5{background:#ffe0c2;border-color:#e67e22}
+#ws-msg{min-height:24px;text-align:center;font-size:14px;font-weight:700;color:#002395;margin:4px 0 8px}
+.ws-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ws-btns button{padding:9px 16px;border-radius:10px;border:1.5px solid #002395;background:#fff;color:#002395;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.ws-btns button:hover{background:#e8f1ff}
+</style>
+</head>
+<body id="top">
+<div class="container">
+<a href="index.html" class="back-btn">← Ders listesi</a>
+
+<div class="hero">
+<small>FRANSIZCA A1 · ÜNİTE 1</small>
+<h1>Selamlaşma, Kendini Tanıtma ve Sayılar</h1>
+<div style="font-size:14px">Ders 1, 2 ve 3 tek sayfada: önce Türkçe anlıyoruz, sonra izleyip dinleyerek deniyoruz.</div>
+</div>
+
+<!-- İÇERİKLER -->
+<div class="card" style="border-left-color:var(--gold)">
+<h2>🧭 Ünite 1 İçindekiler</h2>
+<p style="margin:0;font-size:14px">İstediğiniz bölüme doğrudan geçebilir veya sırayla çalışabilirsiniz.</p>
+<div class="toc">
+<a href="#ders-1"><span class="badge">1</span><div><b>Bonjour ! Selamlaşma</b><span>Bonjour, Salut, Bonsoir, Merci, Ça va ?, Enchanté(e)</span></div></a>
+<a href="#ders-2"><span class="badge">2</span><div><b>Je m'appelle… Kendini tanıtma</b><span>Comment tu t'appelles ?, uyruklar, être fiili, J'habite à…</span></div></a>
+<a href="#ders-3"><span class="badge">3</span><div><b>Les nombres 0–10 · Sayılar ve selamlaşma</b><span>zéro – dix, Nasılsın cevapları, Sözcük avı oyunu</span></div></a>
+</div>
+</div>
+
+<!-- =========================================================
+     DERS 1: SELAMLAŞMA
+     ========================================================= -->
+<div class="unit-banner" id="ders-1">
+<div>
+<small>ÜNİTE 1 · BÖLÜM 1</small>
+<h2>Bonjour ! Selamlaşma</h2>
+</div>
+<a class="top-link" href="#top">↑ Başa dön</a>
+</div>
+
+<!-- VİDEO 1 -->
+<div class="card" style="border-left-color:var(--gold)">
+<h2>🎬 Önce izleyin</h2>
+<p style="margin:0 0 10px;font-size:14px">Mehmet ve İpek sabah selamlaşıyor. Videoyu izleyin, sonra derse geçin.</p>
+<div class="video-box">
+<iframe src="https://www.youtube-nocookie.com/embed/DeIu2HK6WU8" title="Mehmet ve İpek: selamlaşma" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+</div>
+
+<!-- VİDEO 2 -->
+<div class="card" style="border-left-color:var(--gold)">
+<h2>🎬 2. Video: Okulda Tanışma (Enchanté)</h2>
+<p style="margin:0 0 10px;font-size:14px">Mehmet ve yeni sınıf arkadaşı Thomas okul koridorunda karşılaşarak tanışıyorlar. Videoyu izleyin ve Fransızcada memnuniyet belirtme kalıbı olan <b>Enchanté</b> kelimesinin kullanımına dikkat edin.</p>
+<div class="video-box">
+<iframe src="https://www.youtube-nocookie.com/embed/7n3LbnBnPEQ" title="Fransızca A1 - Tanışma ve Enchanté" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<div class="dlg-box">
+<p data-say="Salut ! Je m'appelle Mehmet. Et toi ?"><b>Mehmet:</b> Salut ! Je m'appelle Mehmet. Et toi ? 🔊<br><small>(Selam! Benim adım Mehmet. Ya sen?)</small></p>
+<p data-say="Moi, c'est Thomas. Enchanté !"><b>Thomas:</b> Moi, c'est Thomas. Enchanté ! 🔊<br><small>(Ben Thomas. Memnun oldum!)</small></p>
+<p data-say="Enchanté, Thomas !"><b>Mehmet:</b> Enchanté, Thomas ! 🔊<br><small>(Memnun oldum, Thomas!)</small></p>
+</div>
+<div class="hint">
+💡 <b>Dilbilgisi İpucu:</b> Fransızcada <i>Enchanté</i> "Memnun oldum" anlamına gelir.
+<ul>
+<li>Erkekler konuşurken veya yazarken: <b>Enchanté</b></li>
+<li>Kadınlar konuşurken: Okunuşu aynıdır fakat yazımda sonuna fazladan bir "e" eklenir: <b>Enchantée</b></li>
+</ul>
+</div>
+</div>
+
+<!-- 1.1 GÜNÜN SAATİNE GÖRE SELAMLAŞMA -->
+<div class="card">
+<h2>1.1 Günün saatine göre selamlaşma</h2>
+<p style="margin:0;font-size:14px">Fransızcada selam, günün saatine göre değişir. Resimlerdeki kutulara tıklayıp sesi dinleyin.</p>
+<svg viewBox="0 0 600 190" role="img" aria-label="Gün içinde selamlaşma: Bonjour gündüz, Bonsoir akşam, Bonne nuit gece">
+<rect x="0" y="0" width="600" height="190" rx="14" fill="#eaf3fb"/>
+<g data-say="Bonjour"><rect class="hl" x="12" y="12" width="184" height="166" rx="14" fill="#fff6cf" stroke="#f1c40f" stroke-width="1.5"/>
+<circle cx="104" cy="62" r="24" fill="#f5b700"/>
+<g stroke="#f5b700" stroke-width="4" stroke-linecap="round"><path d="M104 22v8M104 94v8M64 62h8M136 62h8M76 34l6 6M126 84l6 6M132 34l-6 6M82 84l-6 6"/></g>
+<text x="104" y="132" text-anchor="middle" font-size="20" font-weight="700" fill="#002395">Bonjour</text>
+<text x="104" y="152" text-anchor="middle" font-size="13" fill="#555">Günaydın / İyi günler</text>
+<text x="104" y="169" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Bonsoir"><rect class="hl" x="208" y="12" width="184" height="166" rx="14" fill="#ffe3d1" stroke="#e67e22" stroke-width="1.5"/>
+<path d="M240 80a32 32 0 0 1 64 0z" fill="#e67e22"/><path d="M226 84h92" stroke="#c0561b" stroke-width="4" stroke-linecap="round"/>
+<path d="M232 96h80M242 106h60" stroke="#f0a36b" stroke-width="3" stroke-linecap="round"/>
+<text x="300" y="132" text-anchor="middle" font-size="20" font-weight="700" fill="#002395" transform="translate(-28 0)">Bonsoir</text>
+<text x="272" y="152" text-anchor="middle" font-size="13" fill="#555">İyi akşamlar</text>
+<text x="272" y="169" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Bonne nuit"><rect class="hl" x="404" y="12" width="184" height="166" rx="14" fill="#dfe4f7" stroke="#34495e" stroke-width="1.5"/>
+<path d="M512 38a28 28 0 1 0 22 44a22 22 0 1 1 -22 -44z" fill="#34495e"/>
+<circle cx="450" cy="40" r="2.5" fill="#34495e"/><circle cx="548" cy="60" r="2.5" fill="#34495e"/><circle cx="440" cy="82" r="2" fill="#34495e"/>
+<text x="496" y="132" text-anchor="middle" font-size="20" font-weight="700" fill="#002395">Bonne nuit</text>
+<text x="496" y="152" text-anchor="middle" font-size="13" fill="#555">İyi geceler</text>
+<text x="496" y="169" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+</svg>
+<div class="hint">💡 <b>Bonne nuit</b> sadece <u>yatmadan önce</u> söylenir. Gece biriyle karşılaşınca <b>Bonsoir</b> denir.</div>
+</div>
+
+<!-- 1.2 TEMEL KELİMELER -->
+<div class="card">
+<h2>1.2 Temel kelimeler</h2>
+<p style="margin:0;font-size:14px">Her satıra tıklayınca Fransızca sesi duyarsınız. Önce dinleyin, sonra sesli tekrar edin.</p>
+<div class="words">
+<button type="button" class="w" data-say="Salut"><span class="ico">👋</span><div><b>Salut</b><span>Selam (arkadaşlar arasında)</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Au revoir"><span class="ico">🚶</span><div><b>Au revoir</b><span>Hoşça kal / Görüşürüz</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Merci"><span class="ico">🙏</span><div><b>Merci</b><span>Teşekkürler</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="S'il vous plaît"><span class="ico">🤝</span><div><b>S'il vous plaît</b><span>Lütfen</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Ça va ?"><span class="ico">🙂</span><div><b>Ça va ?</b><span>Nasılsın? / İyi misin?</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Très bien, merci"><span class="ico">👍</span><div><b>Très bien, merci</b><span>Çok iyiyim, teşekkürler</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Enchanté"><span class="ico">😊</span><div><b>Enchanté(e)</b><span>Memnun oldum</span></div><em>🔊</em></button>
+</div>
+<div class="hint">🎧 <b>Dinleme ipucu:</b> Fransızcada sondaki harfler çoğunlukla okunmaz (<i>salut</i>, <i>merci</i>, <i>bonjour</i>). Yazıya bakarak okumaya çalışmayın, sesi dinleyip taklit edin. İstediğiniz kadar tekrar dinleyebilirsiniz.</div>
+</div>
+
+<!-- 1.3 MİNİ DİYALOG -->
+<div class="card">
+<h2>1.3 Mini diyalog</h2>
+<p style="margin:0;font-size:14px">Baloncuklara tıklayıp cümleleri dinleyin.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="Marie ve Ahmet selamlaşıyor">
+<rect width="600" height="300" rx="14" fill="#f7f9fc"/>
+<g><circle cx="56" cy="60" r="26" fill="#ffd9b3"/><circle cx="46" cy="56" r="3" fill="#333"/><circle cx="66" cy="56" r="3" fill="#333"/><path d="M45 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M30 52q4-28 26-26q24-2 26 26q-8-14-26-14q-18 0-26 14z" fill="#8a4b1c"/><rect x="34" y="90" width="44" height="46" rx="12" fill="#002395"/><text x="56" y="154" text-anchor="middle" font-size="13" font-weight="700">Marie</text></g>
+<g><circle cx="544" cy="60" r="26" fill="#f2c9a0"/><circle cx="534" cy="56" r="3" fill="#333"/><circle cx="554" cy="56" r="3" fill="#333"/><path d="M533 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M518 50q6-24 26-24q22 0 26 24q-10-10-26-10q-16 0-26 10z" fill="#222"/><rect x="522" y="90" width="44" height="46" rx="12" fill="#e74c3c"/><text x="544" y="154" text-anchor="middle" font-size="13" font-weight="700">Ahmet</text></g>
+<g data-say="Bonjour ! Je m'appelle Marie. Et toi ?"><rect class="hl" x="94" y="22" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="46" font-size="15" font-weight="700" fill="#002395">Bonjour ! Je m'appelle Marie.</text><text x="108" y="66" font-size="12" fill="#666">Merhaba! Benim adım Marie. Ya senin?</text></g>
+<g data-say="Salut Marie ! Je m'appelle Ahmet."><rect class="hl" x="206" y="96" width="300" height="58" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="220" y="120" font-size="15" font-weight="700" fill="#c0392b">Salut Marie ! Je m'appelle Ahmet.</text><text x="220" y="140" font-size="12" fill="#666">Selam Marie! Benim adım Ahmet.</text></g>
+<g data-say="Enchantée ! Ça va ?"><rect class="hl" x="94" y="170" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="194" font-size="15" font-weight="700" fill="#002395">Enchantée ! Ça va ?</text><text x="108" y="214" font-size="12" fill="#666">Memnun oldum! Nasılsın?</text></g>
+<g data-say="Ça va très bien, merci. Et toi ?"><rect class="hl" x="206" y="238" width="300" height="52" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="220" y="260" font-size="15" font-weight="700" fill="#c0392b">Ça va très bien, merci. Et toi ?</text><text x="220" y="279" font-size="12" fill="#666">Çok iyiyim, teşekkürler. Ya sen?</text></g>
+</svg>
+<div class="hint">✏️ <b>Je m'appelle…</b> = Benim adım… (kelimesi kelimesine: "kendimi … diye çağırırım")<br><b>Et toi ?</b> = Ya sen? (arkadaşa) · <b>Et vous ?</b> = Ya siz? (resmi)</div>
+<div class="table-wrap"><table>
+<tr><th>Samimi (tu)</th><th>Resmi (vous)</th></tr>
+<tr><td>Salut ! Ça va ?</td><td>Bonjour ! Comment allez-vous ?</td></tr>
+<tr><td>Et toi ?</td><td>Et vous ?</td></tr>
+</table></div>
+</div>
+
+<!-- 1.4 ETKİNLİK -->
+<div class="card">
+<h2>1.4 Bölüm 1 etkinliği · Selamlaşma</h2>
+<p style="margin:0;font-size:14px">Öğrendiklerinizi deneyin. 🔊 olan sorularda önce sesi dinleyin.</p>
+<div class="qbar" id="bar-1"><i></i></div>
+<div id="quiz-1"></div>
+</div>
+
+<!-- =========================================================
+     DERS 2: KENDİNİ TANITMA
+     ========================================================= -->
+<div class="unit-banner" id="ders-2">
+<div>
+<small>ÜNİTE 1 · BÖLÜM 2</small>
+<h2>Je m'appelle… Kendini tanıtma</h2>
+</div>
+<a class="top-link" href="#top">↑ Başa dön</a>
+</div>
+
+<div class="card" style="border-left-color:var(--gold)">
+<h2>🎬 Önce izleyin</h2>
+<p style="margin:0 0 6px;font-size:14px"><b>Bölüm 1:</b> Mehmet ve İpek tanışıyor.</p>
+<div class="video-box">
+<iframe src="https://www.youtube-nocookie.com/embed/uH9dHKAbAN8" title="Bölüm 1: tanışma" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+<p style="margin:16px 0 6px;font-size:14px"><b>Bölüm 2:</b> Uyruk ve yaşadıkları şehir.</p>
+<div class="video-box">
+<iframe src="https://www.youtube-nocookie.com/embed/76gRD6-w5ok" title="Bölüm 2: uyruk ve şehir" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+</div>
+
+<div class="card">
+<h2>2.1 Adını sormak ve söylemek</h2>
+<p style="margin:0;font-size:14px">Kutulara tıklayıp dinleyin.</p>
+<svg viewBox="0 0 600 170" role="img" aria-label="Soru ve cevap: Comment tu t'appelles ? Je m'appelle Mehmet">
+<rect width="600" height="170" rx="14" fill="#eaf3fb"/>
+<g data-say="Comment tu t'appelles ?"><rect class="hl" x="20" y="30" width="270" height="92" rx="18" fill="#fff" stroke="#002395" stroke-width="2"/>
+<text x="155" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#002395">Comment tu</text><text x="155" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#002395">t'appelles ?</text><text x="155" y="109" text-anchor="middle" font-size="12" fill="#666">Adın ne? 🔊</text></g>
+<g data-say="Je m'appelle Mehmet"><rect class="hl" x="318" y="24" width="262" height="110" rx="12" fill="#fff" stroke="#e74c3c" stroke-width="2"/>
+<path d="M318 36a12 12 0 0 1 12-12h238a12 12 0 0 1 12 12v30h-262z" fill="#e74c3c"/>
+<text x="449" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">JE M'APPELLE</text>
+<text x="449" y="104" text-anchor="middle" font-size="30" font-weight="700" fill="#2c3e50">Mehmet</text><text x="449" y="124" text-anchor="middle" font-size="12" fill="#666">Benim adım Mehmet 🔊</text></g>
+</svg>
+<div class="words">
+<button type="button" class="w" data-say="Comment tu t'appelles ?"><span class="ico">❓</span><div><b>Comment tu t'appelles ?</b><span>Adın ne? (arkadaşa)</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Comment vous appelez-vous ?"><span class="ico">🎩</span><div><b>Comment vous appelez-vous ?</b><span>Adınız nedir? (resmi)</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Je m'appelle Mehmet."><span class="ico">🪪</span><div><b>Je m'appelle…</b><span>Benim adım…</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Enchanté. Enchantée."><span class="ico">😊</span><div><b>Enchanté(e)</b><span>Memnun oldum (erkek / kadın)</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Et toi ?"><span class="ico">🔁</span><div><b>Et toi ?</b><span>Ya sen?</span></div><em>🔊</em></button>
+</div>
+</div>
+
+<div class="card">
+<h2>2.2 Uyruğunu söylemek: Je suis…</h2>
+<p style="margin:0;font-size:14px">Kız ve erkek için uyruk sözcüğü değişir. Kırmızı <b style="color:#e74c3c">e</b> harfi dişil ekidir.</p>
+<svg viewBox="0 0 600 190" role="img" aria-label="Uyruk: Mehmet je suis turc, İpek je suis turque, Marie je suis française">
+<rect width="600" height="190" rx="14" fill="#f7f9fc"/>
+<g data-say="Je suis turc"><rect class="hl" x="12" y="12" width="184" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<rect x="77" y="26" width="54" height="36" rx="3" fill="#e30a17"/><circle cx="97" cy="44" r="10" fill="#fff"/><circle cx="100" cy="44" r="8" fill="#e30a17"/><text x="113" y="49" font-size="13" fill="#fff" text-anchor="middle">★</text>
+<text x="104" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#2c3e50">Mehmet</text>
+<text x="104" y="110" text-anchor="middle" font-size="12" fill="#555">erkek</text>
+<text x="104" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#002395">Je suis turc<tspan fill="#e74c3c"></tspan></text>
+<text x="104" y="165" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Je suis turque"><rect class="hl" x="208" y="12" width="184" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<rect x="273" y="26" width="54" height="36" rx="3" fill="#e30a17"/><circle cx="293" cy="44" r="10" fill="#fff"/><circle cx="296" cy="44" r="8" fill="#e30a17"/><text x="309" y="49" font-size="13" fill="#fff" text-anchor="middle">★</text>
+<text x="300" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#2c3e50">İpek</text>
+<text x="300" y="110" text-anchor="middle" font-size="12" fill="#555">kız</text>
+<text x="300" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#002395">Je suis turqu<tspan fill="#e74c3c">e</tspan></text>
+<text x="300" y="165" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Je suis française"><rect class="hl" x="404" y="12" width="184" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<rect x="469" y="26" width="18" height="36" fill="#002395"/><rect x="487" y="26" width="18" height="36" fill="#fff" stroke="#ddd" stroke-width=".5"/><rect x="505" y="26" width="18" height="36" fill="#ed2939"/>
+<text x="496" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#2c3e50">Marie</text>
+<text x="496" y="110" text-anchor="middle" font-size="12" fill="#555">kız (Fransa)</text>
+<text x="496" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#002395">Je suis français<tspan fill="#e74c3c">e</tspan></text>
+<text x="496" y="165" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+</svg>
+<div class="hint">🎧 <b>turc</b> ve <b>turque</b> aynı okunur, fark sadece yazıdadır. <b>français</b> ile <b>française</b> farklı okunur: sondaki e ile birlikte "z" sesi duyulur. Aşağıdan dinleyip karşılaştırın.</div>
+<div class="table-wrap"><table>
+<tr><th>Erkek</th><th>Kadın</th></tr>
+<tr data-say="turc. turque."><td>turc</td><td>turqu<b style="color:#e74c3c">e</b> 🔊</td></tr>
+<tr data-say="français. française."><td>français</td><td>français<b style="color:#e74c3c">e</b> 🔊</td></tr>
+<tr data-say="étudiant. étudiante."><td>étudiant</td><td>étudiant<b style="color:#e74c3c">e</b> 🔊</td></tr>
+</table></div>
+</div>
+
+<div class="card">
+<h2>2.3 Mini dilbilgisi: être (olmak)</h2>
+<div class="table-wrap"><table>
+<tr><th>Özne</th><th>être</th><th>Örnek</th></tr>
+<tr data-say="Je suis turc."><td>je</td><td><b>suis</b></td><td>Je suis turc. 🔊</td></tr>
+<tr data-say="Tu es turc ?"><td>tu</td><td><b>es</b></td><td>Tu es turc ? 🔊</td></tr>
+<tr data-say="Il est français."><td>il</td><td><b>est</b></td><td>Il est français. 🔊</td></tr>
+<tr data-say="Elle est française."><td>elle</td><td><b>est</b></td><td>Elle est française. 🔊</td></tr>
+</table></div>
+<div class="words">
+<button type="button" class="w" data-say="J'habite à Ankara."><span class="ico">🏠</span><div><b>J'habite à Ankara.</b><span>Ankara'da yaşıyorum.</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Oui. Non."><span class="ico">✅</span><div><b>Oui / Non</b><span>Evet / Hayır</span></div><em>🔊</em></button>
+</div>
+</div>
+
+<div class="card">
+<h2>2.4 Mini diyalog</h2>
+<p style="margin:0;font-size:14px">Baloncuklara tıklayıp cümleleri dinleyin.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="İpek ve Mehmet tanışıyor">
+<rect width="600" height="300" rx="14" fill="#f7f9fc"/>
+<g><circle cx="56" cy="60" r="26" fill="#ffd9b3"/><circle cx="46" cy="56" r="3" fill="#333"/><circle cx="66" cy="56" r="3" fill="#333"/><path d="M45 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M30 52q4-28 26-26q24-2 26 26q-8-14-26-14q-18 0-26 14z" fill="#8a4b1c"/><rect x="34" y="90" width="44" height="46" rx="12" fill="#002395"/><text x="56" y="154" text-anchor="middle" font-size="13" font-weight="700">İpek</text></g>
+<g><circle cx="544" cy="60" r="26" fill="#f2c9a0"/><circle cx="534" cy="56" r="3" fill="#333"/><circle cx="554" cy="56" r="3" fill="#333"/><path d="M533 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M518 50q6-24 26-24q22 0 26 24q-10-10-26-10q-16 0-26 10z" fill="#222"/><rect x="522" y="90" width="44" height="46" rx="12" fill="#e74c3c"/><text x="544" y="154" text-anchor="middle" font-size="13" font-weight="700">Mehmet</text></g>
+<g data-say="Salut ! Comment tu t'appelles ?"><rect class="hl" x="94" y="22" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="46" font-size="14" font-weight="700" fill="#002395">Salut ! Comment tu t'appelles ?</text><text x="108" y="66" font-size="12" fill="#666">Selam! Adın ne?</text></g>
+<g data-say="Je m'appelle Mehmet. Et toi ?"><rect class="hl" x="190" y="96" width="300" height="58" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="204" y="120" font-size="14" font-weight="700" fill="#c0392b">Je m'appelle Mehmet. Et toi ?</text><text x="204" y="140" font-size="12" fill="#666">Benim adım Mehmet. Ya senin?</text></g>
+<g data-say="Je m'appelle Ipek. Tu es turc ?"><rect class="hl" x="94" y="170" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="194" font-size="14" font-weight="700" fill="#002395">Je m'appelle Ipek. Tu es turc ?</text><text x="108" y="214" font-size="12" fill="#666">Benim adım İpek. Sen Türk müsün?</text></g>
+<g data-say="Oui, je suis turc. J'habite à Ankara."><rect class="hl" x="190" y="238" width="300" height="52" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="204" y="260" font-size="13" font-weight="700" fill="#c0392b">Oui, je suis turc. J'habite à Ankara.</text><text x="204" y="279" font-size="12" fill="#666">Evet, Türküm. Ankara'da yaşıyorum.</text></g>
+</svg>
+</div>
+
+<div class="card">
+<h2>2.5 Bölüm 2 etkinliği · Kendini tanıtma</h2>
+<p style="margin:0;font-size:14px">🔊 olan sorularda önce sesi dinleyin.</p>
+<div class="qbar" id="bar-2"><i></i></div>
+<div id="quiz-2"></div>
+</div>
+
+<!-- =========================================================
+     DERS 3: SAYILAR 0-10 VE SELAMLAŞMA
+     ========================================================= -->
+<div class="unit-banner" id="ders-3">
+<div>
+<small>ÜNİTE 1 · BÖLÜM 3</small>
+<h2>Les nombres 0–10 · Sayılar ve selamlaşma</h2>
+</div>
+<a class="top-link" href="#top">↑ Başa dön</a>
+</div>
+
+<div class="card" style="border-left-color:var(--gold)">
+<h2>🎬 Önce izleyin</h2>
+<p style="margin:0 0 10px;font-size:14px">Sıfırdan ona kadar sayıyoruz, "Nasılsın?" sorusuna cevap veriyoruz.</p>
+<div class="video-box">
+<iframe src="https://www.youtube-nocookie.com/embed/7WPkuWoOSI8" title="Mehmet ve İpek: sayılar ve selamlaşma" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+</div>
+
+<div class="card">
+<h2>3.1 Sayılar: 0'dan 10'a</h2>
+<p style="margin:0;font-size:14px">Her kutuda rakam, Fransızca yazılışı ve Türkçe karşılığı var.</p>
+<svg viewBox="0 0 600 330" role="img" aria-label="Fransızca sayılar sıfırdan ona: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix">
+<rect width="600" height="330" rx="14" fill="#f7f9fc"/>
+<g data-say="zéro"><rect class="hl" x="12" y="12" width="138" height="98" rx="14" fill="#fff6cf" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="32" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">0</text>
+<text x="96" y="54" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">zéro</text>
+<text x="96" y="74" text-anchor="middle" font-size="12" fill="#666">sıfır</text>
+<text x="81" y="100" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="un"><rect class="hl" x="159" y="12" width="138" height="98" rx="14" fill="#e8f1ff" stroke="#002395" stroke-width="1.5"/>
+<text x="179" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">1</text>
+<text x="243" y="54" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">un</text>
+<text x="243" y="74" text-anchor="middle" font-size="12" fill="#666">bir</text>
+<text x="228" y="100" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="deux"><rect class="hl" x="306" y="12" width="138" height="98" rx="14" fill="#ffe9e3" stroke="#e74c3c" stroke-width="1.5"/>
+<text x="326" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">2</text>
+<text x="390" y="54" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">deux</text>
+<text x="390" y="74" text-anchor="middle" font-size="12" fill="#666">iki</text>
+<text x="375" y="100" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="trois"><rect class="hl" x="453" y="12" width="138" height="98" rx="14" fill="#e6f7ec" stroke="#27ae60" stroke-width="1.5"/>
+<text x="473" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">3</text>
+<text x="537" y="54" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">trois</text>
+<text x="537" y="74" text-anchor="middle" font-size="12" fill="#666">üç</text>
+<text x="522" y="100" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="quatre"><rect class="hl" x="12" y="120" width="138" height="98" rx="14" fill="#fff6cf" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="32" y="178" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">4</text>
+<text x="96" y="162" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">quatre</text>
+<text x="96" y="182" text-anchor="middle" font-size="12" fill="#666">dört</text>
+<text x="81" y="208" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="cinq"><rect class="hl" x="159" y="120" width="138" height="98" rx="14" fill="#e8f1ff" stroke="#002395" stroke-width="1.5"/>
+<text x="179" y="178" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">5</text>
+<text x="243" y="162" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">cinq</text>
+<text x="243" y="182" text-anchor="middle" font-size="12" fill="#666">beş</text>
+<text x="228" y="208" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="six"><rect class="hl" x="306" y="120" width="138" height="98" rx="14" fill="#ffe9e3" stroke="#e74c3c" stroke-width="1.5"/>
+<text x="326" y="178" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">6</text>
+<text x="390" y="162" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">six</text>
+<text x="390" y="182" text-anchor="middle" font-size="12" fill="#666">altı</text>
+<text x="375" y="208" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="sept"><rect class="hl" x="453" y="120" width="138" height="98" rx="14" fill="#e6f7ec" stroke="#27ae60" stroke-width="1.5"/>
+<text x="473" y="178" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">7</text>
+<text x="537" y="162" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">sept</text>
+<text x="537" y="182" text-anchor="middle" font-size="12" fill="#666">yedi</text>
+<text x="522" y="208" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="huit"><rect class="hl" x="12" y="228" width="138" height="98" rx="14" fill="#fff6cf" stroke="#f1c40f" stroke-width="1.5"/>
+<text x="32" y="286" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">8</text>
+<text x="96" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">huit</text>
+<text x="96" y="290" text-anchor="middle" font-size="12" fill="#666">sekiz</text>
+<text x="81" y="316" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="neuf"><rect class="hl" x="159" y="228" width="138" height="98" rx="14" fill="#e8f1ff" stroke="#002395" stroke-width="1.5"/>
+<text x="179" y="286" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">9</text>
+<text x="243" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">neuf</text>
+<text x="243" y="290" text-anchor="middle" font-size="12" fill="#666">dokuz</text>
+<text x="228" y="316" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="dix"><rect class="hl" x="306" y="228" width="138" height="98" rx="14" fill="#ffe9e3" stroke="#e74c3c" stroke-width="1.5"/>
+<text x="326" y="286" text-anchor="middle" font-size="40" font-weight="700" fill="#2c3e50">10</text>
+<text x="390" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#002395">dix</text>
+<text x="390" y="290" text-anchor="middle" font-size="12" fill="#666">on</text>
+<text x="375" y="316" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g><rect x="453" y="228" width="135" height="98" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="520" y="268" text-anchor="middle" font-size="13" fill="#555">Kutulara tıklayıp</text><text x="520" y="288" text-anchor="middle" font-size="13" fill="#555">sayıyı dinleyin</text></g>
+</svg>
+<div class="hint">🎧 <b>deux</b> ve <b>trois</b>'da son harf okunmaz. <b>cinq, six, sept, huit, neuf, dix</b>'te ise son ünsüz duyulur. Dinleyip taklit edin.</div>
+<div class="words">
+<button type="button" class="w" data-say="zéro, un, deux, trois, quatre, cinq"><span class="ico">🔢</span><div><b>0 – 5</b><span>zéro, un, deux, trois, quatre, cinq</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="six, sept, huit, neuf, dix"><span class="ico">🔢</span><div><b>6 – 10</b><span>six, sept, huit, neuf, dix</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix"><span class="ico">🎵</span><div><b>Hepsini birden dinleyin</b><span>1 – 10</span></div><em>🔊</em></button>
+</div>
+</div>
+
+<div class="card">
+<h2>3.2 Nasılsın? Cevaplar</h2>
+<p style="margin:0;font-size:14px">Bölüm 1'de <i>Ça va ?</i> öğrendik. Şimdi cevap çeşitlerini ekliyoruz.</p>
+<svg viewBox="0 0 600 190" role="img" aria-label="Nasılsın sorusuna cevaplar: très bien, pas mal, comme ci comme ça, ça ne va pas bien">
+<rect width="600" height="190" rx="14" fill="#f7f9fc"/>
+<g data-say="Ça va très bien !"><rect class="hl" x="12" y="12" width="138" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<g transform="translate(81 66)"><circle r="34" fill="#ffe066" stroke="#d4a017" stroke-width="2"/><circle cx="-12" cy="-6" r="3.5" fill="#333"/><circle cx="12" cy="-6" r="3.5" fill="#333"/><path d="M-14 8q14 20 28 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<text x="81" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#002395">Très bien</text>
+<text x="81" y="144" text-anchor="middle" font-size="12" fill="#666">Çok iyiyim</text>
+<text x="81" y="166" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Pas mal."><rect class="hl" x="159" y="12" width="138" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<g transform="translate(228 66)"><circle r="34" fill="#ffe680" stroke="#d4a017" stroke-width="2"/><circle cx="-12" cy="-6" r="3.5" fill="#333"/><circle cx="12" cy="-6" r="3.5" fill="#333"/><path d="M-12 10q12 10 24 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<text x="228" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#002395">Pas mal</text>
+<text x="228" y="144" text-anchor="middle" font-size="12" fill="#666">Fena değil</text>
+<text x="228" y="166" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Comme ci, comme ça."><rect class="hl" x="306" y="12" width="138" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<g transform="translate(375 66)"><circle r="34" fill="#ffeeaa" stroke="#d4a017" stroke-width="2"/><circle cx="-12" cy="-6" r="3.5" fill="#333"/><circle cx="12" cy="-6" r="3.5" fill="#333"/><path d="M-12 14h24" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<text x="375" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#002395">Comme ci, comme ça</text>
+<text x="375" y="144" text-anchor="middle" font-size="12" fill="#666">İdare eder</text>
+<text x="375" y="166" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+<g data-say="Ça ne va pas bien."><rect class="hl" x="453" y="12" width="138" height="166" rx="14" fill="#fff" stroke="#c9d3ea" stroke-width="1.5"/>
+<g transform="translate(522 66)"><circle r="34" fill="#ffe9b3" stroke="#d4a017" stroke-width="2"/><circle cx="-12" cy="-6" r="3.5" fill="#333"/><circle cx="12" cy="-6" r="3.5" fill="#333"/><path d="M-20 -18l10 -3M20 -18l-10 -3" stroke="#333" stroke-width="2" stroke-linecap="round"/><path d="M-12 20q12 -12 24 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<text x="522" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#002395">Ça ne va pas bien</text>
+<text x="522" y="144" text-anchor="middle" font-size="12" fill="#666">İyi değilim</text>
+<text x="522" y="166" text-anchor="middle" font-size="12" fill="#555">🔊 Dinle</text></g>
+</svg>
+<div class="words">
+<button type="button" class="w" data-say="Ça va ?"><span class="ico">❓</span><div><b>Ça va ?</b><span>Nasılsın? / İyi misin?</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="À demain !"><span class="ico">👋</span><div><b>À demain !</b><span>Yarın görüşürüz!</span></div><em>🔊</em></button>
+<button type="button" class="w" data-say="Bonne journée !"><span class="ico">☀️</span><div><b>Bonne journée !</b><span>İyi günler! (günün geri kalanı için)</span></div><em>🔊</em></button>
+</div>
+<div class="hint">💡 <b>Comme ci, comme ça</b> "şöyle böyle, idare eder" demektir. Çok iyi değil, çok kötü de değil.</div>
+</div>
+
+<div class="card">
+<h2>3.3 Mini diyalog</h2>
+<p style="margin:0;font-size:14px">Baloncuklara tıklayıp cümleleri dinleyin.</p>
+<svg viewBox="0 0 600 300" role="img" aria-label="İpek ve Mehmet selamlaşıyor">
+<rect width="600" height="300" rx="14" fill="#f7f9fc"/>
+<g><circle cx="56" cy="60" r="26" fill="#ffd9b3"/><circle cx="46" cy="56" r="3" fill="#333"/><circle cx="66" cy="56" r="3" fill="#333"/><path d="M45 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M30 52q4-28 26-26q24-2 26 26q-8-14-26-14q-18 0-26 14z" fill="#8a4b1c"/><rect x="34" y="90" width="44" height="46" rx="12" fill="#002395"/><text x="56" y="154" text-anchor="middle" font-size="13" font-weight="700">İpek</text></g>
+<g><circle cx="544" cy="60" r="26" fill="#f2c9a0"/><circle cx="534" cy="56" r="3" fill="#333"/><circle cx="554" cy="56" r="3" fill="#333"/><path d="M533 70q11 9 22 0" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M518 50q6-24 26-24q22 0 26 24q-10-10-26-10q-16 0-26 10z" fill="#222"/><rect x="522" y="90" width="44" height="46" rx="12" fill="#e74c3c"/><text x="544" y="154" text-anchor="middle" font-size="13" font-weight="700">Mehmet</text></g>
+<g data-say="Bonjour Mehmet ! Ça va ?"><rect class="hl" x="94" y="22" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="46" font-size="14" font-weight="700" fill="#002395">Bonjour Mehmet ! Ça va ?</text><text x="108" y="66" font-size="12" fill="#666">Günaydın Mehmet! Nasılsın?</text></g>
+<g data-say="Comme ci, comme ça. Et toi ?"><rect class="hl" x="190" y="96" width="300" height="58" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="204" y="120" font-size="14" font-weight="700" fill="#c0392b">Comme ci, comme ça. Et toi ?</text><text x="204" y="140" font-size="12" fill="#666">İdare eder. Ya sen?</text></g>
+<g data-say="Très bien, merci ! À demain !"><rect class="hl" x="94" y="170" width="300" height="58" rx="14" fill="#fff" stroke="#002395" stroke-width="2"/><text x="108" y="194" font-size="14" font-weight="700" fill="#002395">Très bien, merci ! À demain !</text><text x="108" y="214" font-size="12" fill="#666">Çok iyiyim, teşekkürler! Yarın görüşürüz!</text></g>
+<g data-say="À demain, Ipek !"><rect class="hl" x="190" y="238" width="300" height="52" rx="14" fill="#fff" stroke="#e74c3c" stroke-width="2"/><text x="204" y="260" font-size="14" font-weight="700" fill="#c0392b">À demain, Ipek !</text><text x="204" y="279" font-size="12" fill="#666">Yarın görüşürüz, İpek!</text></g>
+</svg>
+</div>
+
+<div class="card">
+<h2>3.4 Sözcük avı: 0–10</h2>
+<p style="margin:0;font-size:14px">Rakamların Fransızca yazılışlarını tabloda bulun. Sözcükler yalnızca <b>soldan sağa →</b> ve <b>yukarıdan aşağıya ↓</b> yazılmıştır. İlk harfe basıp son harfe kadar sürükleyin (ya da önce ilk, sonra son harfe dokunun). Her yeni oyunda sözcüklerin yeri değişir.</p>
+<div id="ws-targets"></div>
+<div id="ws-grid"></div>
+<div id="ws-msg"></div>
+<div class="ws-btns"><button type="button" id="ws-new">🔄 Yeni oyun</button><button type="button" id="ws-hint">💡 Sözcükleri göster</button></div>
+</div>
+
+<div class="card">
+<h2>3.5 Bölüm 3 etkinliği · Sayılar 0–10</h2>
+<p style="margin:0;font-size:14px">🔊 olan sorularda önce sesi dinleyin.</p>
+<div class="qbar" id="bar-3"><i></i></div>
+<div id="quiz-3"></div>
+</div>
+
+<div class="nav">
+<a href="index.html">☰ Ders listesi</a>
+<a href="a1-04-yas.html">Sonraki ders: Yaş ve avoir →</a>
+</div>
+<p class="note">© Fatih Mehmet CANITEZ · Fransızca A1 · Ünite 1</p>
+</div>
+
+<script src="ders.js"></script>
+<script>
+(function(){
+  function mountQuiz(boxId, barId, questions, passMsg){
+    var box=document.getElementById(boxId);
+    var bar=document.querySelector('#'+barId+' i');
+    var i=0,score=0,done=false;
+
+    function show(autoPlay){
+      done=false;
+      bar.style.width=(i/questions.length*100)+'%';
+      box.innerHTML='';
+      if(i>=questions.length){
+        var p1=document.createElement('p');
+        p1.className='q';
+        p1.textContent='🎉 Bitti! Skorunuz: '+score+' / '+questions.length;
+        var p2=document.createElement('p');
+        p2.textContent=score>=Math.ceil(questions.length*0.75)?passMsg:'İyi gidiyorsunuz. Kelime kartlarını tekrar dinleyip yeniden deneyin.';
+        var btn=document.createElement('button');
+        btn.type='button';
+        btn.className='btn';
+        btn.textContent='Tekrar dene';
+        btn.addEventListener('click',function(){i=0;score=0;show(true)});
+        box.appendChild(p1);box.appendChild(p2);box.appendChild(btn);
+        return;
+      }
+      var q=questions[i];
+      var pq=document.createElement('p');
+      pq.className='q';
+      pq.textContent=(i+1)+'/'+questions.length+' · '+q.p;
+      box.appendChild(pq);
+
+      if(q.s){
+        var sb=document.createElement('button');
+        sb.type='button';
+        sb.className='btn alt';
+        sb.style.margin='0 0 10px';
+        sb.textContent='🔊 Dinle';
+        sb.addEventListener('click',function(){speak(q.s)});
+        box.appendChild(sb);
+      }
+
+      var opts=document.createElement('div');
+      opts.className='opts';
+      var fb=document.createElement('div');
+      fb.className='qfb';
+      fb.setAttribute('aria-live','polite');
+
+      q.o.forEach(function(txt,k){
+        var ob=document.createElement('button');
+        ob.type='button';
+        ob.className='opt';
+        ob.textContent=txt;
+        ob.addEventListener('click',function(){
+          if(done)return;
+          done=true;
+          var all=opts.querySelectorAll('.opt');
+          if(k===q.a){
+            score++;
+            ob.classList.add('ok');
+            fb.textContent='✅ Doğru!';
+          }else{
+            ob.classList.add('no');
+            all[q.a].classList.add('ok');
+            fb.textContent='❌ Doğru cevap: '+q.o[q.a];
+          }
+          var nx=document.createElement('button');
+          nx.type='button';
+          nx.className='btn';
+          nx.textContent=(i===questions.length-1?'Sonucu gör':'Sonraki');
+          nx.addEventListener('click',function(){i++;show(true)});
+          box.appendChild(nx);
+        });
+        opts.appendChild(ob);
+      });
+
+      box.appendChild(opts);
+      box.appendChild(fb);
+      if(autoPlay&&q.s)speak(q.s);
+    }
+
+    show(false);
+  }
+
+  mountQuiz('quiz-1','bar-1',[
+    {p:'Sabah okula girerken öğretmeninizi nasıl selamlarsınız?',o:['Bonne nuit','Bonjour','Au revoir'],a:1},
+    {p:'Yakın arkadaşınıza samimi bir selam verin.',o:['Salut','Merci','Bonne nuit'],a:0},
+    {p:'🔊 Duyduğunuz kelimenin anlamı nedir?',s:'Merci',o:['Lütfen','Teşekkürler','Hoşça kal'],a:1},
+    {p:'Akşam 20:00\'de restorana girdiniz. Garsona ne dersiniz?',o:['Bonsoir','Bonjour','Salut'],a:0},
+    {p:'🔊 Duyduğunuz ifadenin anlamı nedir?',s:'Au revoir',o:['Memnun oldum','Hoşça kal','Günaydın'],a:1},
+    {p:'Yatmadan önce aile bireyine ne dersiniz?',o:['Bonsoir','Bonne nuit','Enchanté'],a:1}
+  ],'Harika! Bölüm 2\'ye (Kendini Tanıtma) hazırsınız.');
+
+  mountQuiz('quiz-2','bar-2',[
+    {p:'Arkadaşınızın adını sormak için ne dersiniz?',o:['Je m\'appelle Mehmet','Comment tu t\'appelles ?','Enchanté'],a:1},
+    {p:'🔊 Duyduğunuz cümlenin anlamı nedir?',s:'Je m\'appelle Ipek.',o:['Ben Türküm','Benim adım İpek','Memnun oldum'],a:1},
+    {p:'İpek kendi uyruğunu söylüyor. Hangisi doğru?',o:['Je suis turc','Je suis turque','Tu es turque'],a:1},
+    {p:'🔊 Duyduğunuz ifadenin anlamı nedir?',s:'Enchanté',o:['Memnun oldum','Teşekkürler','Hoşça kal'],a:0},
+    {p:'Boşluğu doldurun: « Tu ______ turc ? »',o:['es','suis','est'],a:0},
+    {p:'"Ankara\'da yaşıyorum" demek için hangisi doğru?',o:['Je m\'appelle Ankara','J\'habite à Ankara','Tu es Ankara'],a:1}
+  ],'Harika! Bölüm 3\'e (Sayılar 0–10) hazırsınız.');
+
+  mountQuiz('quiz-3','bar-3',[
+    {p:'🔊 Duyduğunuz sayı kaçtır?',s:'trois',o:['2','3','5'],a:1},
+    {p:'🔊 Duyduğunuz sayı kaçtır?',s:'huit',o:['6','9','8'],a:2},
+    {p:'5 sayısının Fransızcası hangisidir?',o:['six','cinq','sept'],a:1},
+    {p:'🔊 Duyduğunuz sayı kaçtır?',s:'neuf',o:['9','4','10'],a:0},
+    {p:'« Comme ci, comme ça » ne demektir?',o:['Çok iyiyim','İdare eder','Hoşça kal'],a:1},
+    {p:'Yarın arkadaşınızla görüşeceksiniz. Vedalaşırken ne dersiniz?',o:['Bonsoir','À demain','Merci'],a:1},
+    {p:'deux + trois = ?',o:['quatre','six','cinq'],a:2}
+  ],'Tebrikler! Ünite 1\'in ilk 3 bölümünü başarıyla tamamladınız.');
+})();
+</script>
+<script>
+(function(){
+var W=[['0','zéro','ZERO'],['1','un','UN'],['2','deux','DEUX'],['3','trois','TROIS'],['4','quatre','QUATRE'],['5','cinq','CINQ'],['6','six','SIX'],['7','sept','SEPT'],['8','huit','HUIT'],['9','neuf','NEUF'],['10','dix','DIX']];
+var N=10,A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+var g,found,hint=false,start=null,pending=null,dragging=false,path=[];
+var gridEl=document.getElementById('ws-grid'),tEl=document.getElementById('ws-targets'),mEl=document.getElementById('ws-msg');
+function rnd(n){return Math.floor(Math.random()*n)}
+function say(t){if(typeof speak==='function'){speak(t);return}try{if(!window.speechSynthesis)return;var u=new SpeechSynthesisUtterance(t);u.lang='fr-FR';u.rate=.85;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}catch(e){}}
+function make(){
+ for(var tr=0;tr<300;tr++){
+  var b=[],r,c,i;
+  for(r=0;r<N;r++){b[r]=[];for(c=0;c<N;c++)b[r][c]=''}
+  var order=W.slice().sort(function(x,y){return y[2].length-x[2].length||Math.random()-.5});
+  var ok=true;
+  for(i=0;i<order.length&&ok;i++){
+   var w=order[i][2],L=w.length,done=false;
+   for(var t=0;t<400&&!done;t++){
+    var down=rnd(2);
+    r=rnd(down?N-L+1:N);c=rnd(down?N:N-L+1);
+    var fit=true,k;
+    for(k=0;k<L;k++){var rr=r+(down?k:0),cc=c+(down?0:k);if(b[rr][cc]!==''&&b[rr][cc]!==w[k]){fit=false;break}}
+    if(fit){for(k=0;k<L;k++){b[r+(down?k:0)][c+(down?0:k)]=w[k]}done=true}
+   }
+   if(!done)ok=false;
+  }
+  if(ok){for(r=0;r<N;r++)for(c=0;c<N;c++)if(b[r][c]==='')b[r][c]=A.charAt(rnd(26));return b}
+ }
+}
+function chips(){
+ var h='';
+ for(var i=0;i<W.length;i++){
+  var f=found[W[i][2]],cl='ws-t'+(f!==undefined?' done':(hint?' hint':''));
+  h+='<button type="button" class="'+cl+'" data-i="'+i+'">'+W[i][0]+' → '+((f!==undefined||hint)?W[i][1]:'?')+(f!==undefined?' ✓':'')+'</button>';
+ }
+ tEl.innerHTML=h;
+}
+function count(){var n=0;for(var k in found)n++;return n}
+function draw(){
+ var h='';
+ for(var r=0;r<N;r++)for(var c=0;c<N;c++)h+='<div class="ws-c" data-r="'+r+'" data-c="'+c+'">'+g[r][c]+'</div>';
+ gridEl.innerHTML=h;
+}
+function cellAt(r,c){return gridEl.children[r*N+c]}
+function clearSel(){var s=gridEl.querySelectorAll('.sel');for(var i=0;i<s.length;i++)s[i].classList.remove('sel')}
+function calc(s,e){
+ var dr=e[0]-s[0],dc=e[1]-s[1],p=[],k;
+ if(Math.abs(dc)>=Math.abs(dr)){if(dc<0)return [s];for(k=0;k<=dc;k++)p.push([s[0],s[1]+k])}
+ else{if(dr<0)return [s];for(k=0;k<=dr;k++)p.push([s[0]+k,s[1]])}
+ return p;
+}
+function paint(e){clearSel();path=calc(start,e);for(var i=0;i<path.length;i++)cellAt(path[i][0],path[i][1]).classList.add('sel')}
+function finish(){
+ var w='',i;
+ for(i=0;i<path.length;i++)w+=g[path[i][0]][path[i][1]];
+ var idx=-1;
+ for(i=0;i<W.length;i++)if(W[i][2]===w)idx=i;
+ clearSel();
+ if(path.length>1&&idx>=0&&found[w]===undefined){
+  var n=count();found[w]=n;
+  for(i=0;i<path.length;i++)cellAt(path[i][0],path[i][1]).classList.add('f'+(n%6));
+  say(W[idx][1]);
+  mEl.textContent='✔ '+W[idx][0]+' = '+W[idx][1]+'  ('+count()+'/'+W.length+')';
+  chips();
+  if(count()===W.length)mEl.textContent='🎉 Bravo! Tüm sayıları buldunuz ('+W.length+'/'+W.length+'). Yeni oyunda yerler değişir.';
+ }else if(path.length>1){
+  mEl.textContent=(idx>=0&&found[w]!==undefined)?'Bu sözcüğü zaten buldunuz.':'Bu bir sayı değil, tekrar deneyin.';
+ }
+ path=[];
+}
+function cellFrom(e){var el=document.elementFromPoint(e.clientX,e.clientY);return(el&&el.classList&&el.classList.contains('ws-c'))?el:null}
+gridEl.addEventListener('pointerdown',function(e){
+ var c=cellFrom(e);if(!c)return;e.preventDefault();
+ var p=[+c.getAttribute('data-r'),+c.getAttribute('data-c')];
+ if(pending){start=pending;pending=null;paint(p);finish();return}
+ dragging=true;start=p;paint(p);
+ try{gridEl.setPointerCapture(e.pointerId)}catch(x){}
+});
+gridEl.addEventListener('pointermove',function(e){
+ if(!dragging)return;var c=cellFrom(e);
+ if(c)paint([+c.getAttribute('data-r'),+c.getAttribute('data-c')]);
+});
+function up(){
+ if(!dragging)return;dragging=false;
+ if(path.length<=1){pending=start;clearSel();cellAt(start[0],start[1]).classList.add('sel');path=[];return}
+ finish();
+}
+gridEl.addEventListener('pointerup',up);
+gridEl.addEventListener('pointercancel',function(){dragging=false;pending=null;path=[];clearSel()});
+tEl.addEventListener('click',function(e){
+ var b=e.target.closest?e.target.closest('.ws-t'):null;if(!b)return;
+ var i=+b.getAttribute('data-i');if(found[W[i][2]]!==undefined)say(W[i][1]);
+});
+function newGame(){
+ g=make();found={};start=null;pending=null;dragging=false;path=[];
+ draw();chips();mEl.textContent='';
+}
+document.getElementById('ws-new').addEventListener('click',newGame);
+document.getElementById('ws-hint').addEventListener('click',function(){
+ hint=!hint;this.textContent=hint?'🙈 Sözcükleri gizle':'💡 Sözcükleri göster';chips();
+});
+newGame();
+})();
+</script>
+</body>
+</html>

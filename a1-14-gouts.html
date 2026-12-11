@@ -48,7 +48,7 @@ h2{color:var(--navy);font-size:21px;margin:30px 0 4px;border-left:5px solid var(
 .btn.l{background:#fff;color:var(--navy);border:2px solid var(--navy)}
 .fb{margin:8px 0;font-size:16px}
 .ws{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-width:380px;margin:0 auto 12px;user-select:none}
-.ws button{aspect-ratio:1;padding:0;border:2px solid var(--line);border-radius:8px;background:#fff;font:700 20px system-ui,sans-serif;color:var(--navy);cursor:pointer}
+.ws button{aspect-ratio:1;padding:0;border:2px solid var(--line);border-radius:8px;background:#fff;font:700 clamp(14px,4.5vw,20px) system-ui,sans-serif;color:var(--navy);cursor:pointer}
 .ws button:hover{border-color:var(--navy)}
 .ws button.st{background:var(--gold);color:#fff;border-color:var(--gold)}
 .ws button.fd{background:#e4f6e8;border-color:#2e9e4f;color:#1d6b35}
@@ -141,7 +141,7 @@ function el(tag,cls,html){var n=document.createElement(tag);if(cls)n.className=c
 
   if(id){
     v.className = "video";
-    v.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?rel=0" title="Ders 14 videosu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0" title="Ders 14 videosu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
   } else {
     v.className = "video soon";
     v.textContent = "Video yakında";

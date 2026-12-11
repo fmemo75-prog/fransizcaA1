@@ -141,7 +141,7 @@ function el(tag,cls,html){var n=document.createElement(tag);if(cls)n.className=c
   var v=document.getElementById("video");
   if(VIDEO_ID){
     v.className="video";
-    v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+VIDEO_ID+'" title="Ders 12 videosu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+VIDEO_ID+'" title="Ders 12 videosu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
   }else{
     v.className="video soon"; v.textContent="Video yakında";
   }

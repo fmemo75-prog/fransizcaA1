@@ -1,6 +1,7 @@
 :root{--blue:#2980b9;--dark:#2c3e50;--bg:#f4f7f6;--fr:#002395;--red:#e74c3c;--gold:#f1c40f}
 *{box-sizing:border-box}
-body{font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);margin:0;padding:20px;color:var(--dark);line-height:1.55}
+body{font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);margin:0;padding:16px;color:var(--dark);line-height:1.55;overflow-x:clip}
+@media(max-width:480px){body{padding:12px}.card{padding:16px}}
 .container{max-width:650px;margin:0 auto}
 .back-btn{text-decoration:none;color:var(--blue);font-weight:bold;font-size:14px;display:inline-block;margin-bottom:20px;border:1px solid var(--blue);padding:8px 15px;border-radius:10px}
 .back-btn:hover{background:var(--blue);color:#fff}
@@ -12,7 +13,9 @@ body{font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);margin:0;padd
 .hint{background:#fffbe6;border:1px solid #ffe58f;color:#856404;border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0}
 svg{width:100%;height:auto;display:block}
 [data-say]{cursor:pointer}
-[data-say]:hover .hl{stroke:var(--gold);stroke-width:3}
+[data-say]:hover .hl,[data-say]:focus-visible .hl{stroke:var(--gold);stroke-width:3}
+[data-say]:focus-visible,.nav a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .words{display:grid;gap:10px;margin-top:12px}
 .w{display:flex;align-items:center;gap:12px;border:1px solid #eee;border-radius:15px;padding:10px 14px;background:#fff;text-align:left;font:inherit;width:100%}
 .w:hover,.w:focus-visible{border-color:var(--blue);background:#f0faff;outline:none}
@@ -32,7 +35,7 @@ th{background:#f0f3f9;text-align:left;padding:8px}td{padding:8px;border-bottom:1
 .btn.alt{background:#fff;color:var(--fr);border:2px solid var(--fr)}
 #fb{min-height:24px;font-weight:600;margin-top:10px}
 #bar{height:8px;background:#e3e8ef;border-radius:8px;overflow:hidden}#bar i{display:block;height:100%;background:#27ae60;width:0;transition:width .3s}
-.note{font-size:12px;color:#95a5a6;text-align:center;margin-top:30px}
+.note{font-size:13px;color:#566573;text-align:center;margin-top:30px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .lessons{display:grid;gap:12px;margin-top:14px}

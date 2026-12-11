@@ -8,7 +8,18 @@ function speak(t){
   speechSynthesis.speak(u);
 }
 if('speechSynthesis' in window)speechSynthesis.getVoices();
+document.querySelectorAll('[data-say]').forEach(function(el){
+  if(el.tagName!=='BUTTON'&&el.tagName!=='A'){
+    if(!el.hasAttribute('tabindex'))el.setAttribute('tabindex','0');
+    if(!el.hasAttribute('role'))el.setAttribute('role','button');
+  }
+});
 document.addEventListener('click',function(e){var el=e.target.closest('[data-say]');if(el)speak(el.getAttribute('data-say'))});
+document.addEventListener('keydown',function(e){
+  if(e.key!=='Enter'&&e.key!==' ')return;
+  var el=e.target.closest('[data-say]');
+  if(el&&el.tagName!=='BUTTON'&&el.tagName!=='A'){e.preventDefault();speak(el.getAttribute('data-say'))}
+});
 
 // Etkinlik motoru: ders sayfası önce "Q" dizisini tanımlar
 var i=0,score=0,done=false,box=document.getElementById('quiz'),bar=document.querySelector('#bar i');
