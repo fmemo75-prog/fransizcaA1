@@ -17,10 +17,19 @@
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
   .wrap{max-width:980px;margin:0 auto;padding:20px 16px 48px}
   .back{display:inline-block;margin-bottom:12px;color:var(--accent);text-decoration:none;font-size:.95rem}
+  .page-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:22px}
+  .header-text{flex:1 1 0;min-width:0}
   h1{margin:0 0 4px;font-size:1.7rem}
-  .sub{color:var(--muted);margin:0 0 20px}
-  .steps{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px;padding:0;list-style:none}
+  .sub{color:var(--muted);margin:0 0 16px}
+  .steps{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
   .steps li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem}
+  .header-media{flex:0 0 auto;max-width:100%}
+  .header-img{display:block;width:260px;max-width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;border:1px solid var(--line)}
+  @media (max-width:700px){
+    .page-header{flex-direction:column;align-items:flex-start;gap:16px}
+    .header-media{width:100%}
+    .header-img{width:100%;max-width:380px}
+  }
   .toc-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:24px}
   .toc-card h3{margin:0 0 10px;font-size:1.05rem;color:var(--accent);display:flex;align-items:center;gap:8px}
   .toc-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));gap:8px}
@@ -81,14 +90,21 @@
 <body>
 <div class="wrap">
   <a class="back" href="index.html">← Derslere dön</a>
-  <h1>Video Dersler · İzle ve Tekrar Et</h1>
-  <p class="sub">Fransızca diyalog videoları. Sadece izle, dinle ve tekrar et.</p>
+  <header class="page-header">
+    <div class="header-text">
+      <h1>Video Dersler · İzle ve Tekrar Et</h1>
+      <p class="sub">Fransızca diyalog videoları. Sadece izle, dinle ve tekrar et.</p>
 
-  <ol class="steps">
-    <li>1. İzle</li>
-    <li>2. Yavaş izle</li>
-    <li>3. Metni aç, birlikte söyle</li>
-  </ol>
+      <ol class="steps">
+        <li>1. İzle</li>
+        <li>2. Yavaş izle</li>
+        <li>3. Metni aç, birlikte söyle</li>
+      </ol>
+    </div>
+    <div class="header-media">
+      <img class="header-img" src="images/12.jpg" alt="Video Dersler · İzle ve Tekrar Et">
+    </div>
+  </header>
 
   <div class="toc-card">
     <h3>📋 Hızlı Dizin (İçindekiler)</h3>
