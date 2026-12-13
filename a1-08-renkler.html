@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="ders.css">
 <style>
 :root{--lac:#002395;--kir:#ED2939;--alt:#C9A227}
-.d7{max-width:800px;margin:0 auto;padding:12px 14px 40px;font-family:system-ui,sans-serif;line-height:1.55;color:#1a1a2e}
+.d7{max-width:800px;margin:0 auto;padding:0 0 28px;font-family:system-ui,sans-serif;line-height:1.55;color:#1a1a2e}
 .d7 h1{color:var(--lac);font-size:1.6rem;margin:.4em 0}
 .d7 h2{color:var(--lac);border-bottom:3px solid var(--alt);padding-bottom:4px;margin-top:1.6em}
 .vid-wrap{display:flex;gap:12px;flex-wrap:wrap}
@@ -35,8 +35,8 @@
 .kelime-seti{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 14px}
 .krozet{padding:4px 11px;border-radius:20px;background:#eef1fb;border:1.5px solid #c7cfe9;font-size:.82rem;font-weight:600}
 .krozet.bulundu{background:#dff5e3;border-color:#2e9e4f;text-decoration:line-through;color:#1a6e35}
-.izgara{display:inline-grid;gap:3px;user-select:none;-webkit-user-select:none;touch-action:none}
-.hucre{width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:1.5px solid #d0d5ea;border-radius:6px;font-weight:700;font-size:.82rem;cursor:pointer;background:#fff;text-transform:uppercase;transition:background .1s,border-color .1s}
+.izgara{display:grid;width:100%;max-width:396px;gap:3px;user-select:none;-webkit-user-select:none;touch-action:none}
+.hucre{width:100%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:1.5px solid #d0d5ea;border-radius:6px;font-weight:700;font-size:clamp(12px,3.2vw,.85rem);cursor:pointer;background:#fff;text-transform:uppercase;transition:background .1s,border-color .1s}
 .hucre.secili{background:#c5d2f6;border-color:var(--lac);color:var(--lac)}
 .hucre.bulundu{background:#c8f0d3;border-color:#2e9e4f;color:#1a6e35}
 
@@ -72,15 +72,15 @@
   gap: 4px;
 }
 .cw-cell {
-  width: 52px;
-  height: 52px;
+  width: clamp(32px, 9.2vw, 52px);
+  height: clamp(32px, 9.2vw, 52px);
   background: #fff;
   border-radius: 6px;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 24px;
+  font-size: clamp(16px, 4.5vw, 24px);
   font-weight: 800;
   color: var(--lac);
   cursor: pointer;
@@ -90,7 +90,7 @@
 .cw-cell.empty { background: transparent; box-shadow: none; cursor: default; }
 .cw-cell.selected { background: #fef08a !important; outline: 3px solid #eab308; z-index: 2; }
 .cw-cell.readonly { background: #f1f5f9; color: #475569; cursor: default; }
-.cw-cell .cw-num { position: absolute; top: 2px; left: 4px; font-size: 11px; font-weight: 700; color: #94a3b8; }
+.cw-cell .cw-num { position: absolute; top: 1px; left: 3px; font-size: 12px; line-height: 1; font-weight: 700; color: #475569; }
 
 .cw-clues {
   display: flex;
@@ -550,8 +550,8 @@ doldur("kisi",[["le maître","erkek öğretmen","👨‍🏫"],["la maîtresse",
     });
 
     const gridEl = document.getElementById("cw-grid");
-    gridEl.style.gridTemplateRows = `repeat(${rows}, 52px)`;
-    gridEl.style.gridTemplateColumns = `repeat(${cols}, 52px)`;
+    gridEl.style.gridTemplateRows = `repeat(${rows}, clamp(32px, 9.2vw, 52px))`;
+    gridEl.style.gridTemplateColumns = `repeat(${cols}, clamp(32px, 9.2vw, 52px))`;
     gridEl.innerHTML = "";
     activeCell = null;
 
@@ -716,7 +716,7 @@ doldur("kisi",[["le maître","erkek öğretmen","👨‍🏫"],["la maîtresse",
 
   var sc=document.createElement('div');sc.style.overflowX='auto';
   var g=document.createElement('div');g.className='izgara';
-  g.style.gridTemplateColumns='repeat('+COLS+',30px)';
+  g.style.gridTemplateColumns='repeat('+COLS+',1fr)';
   cells=[];
   for(var r=0;r<ROWS;r++){
    for(var c=0;c<COLS;c++){
