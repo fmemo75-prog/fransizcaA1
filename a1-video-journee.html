@@ -46,7 +46,7 @@
   .card h2{margin:0 0 2px;font-size:1.15rem}
   .tag{display:inline-block;font-size:.78rem;font-weight:600;color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
   .t1{background:var(--accent)} .t2{background:var(--accent2)}
-  .t3{background:#059669} .t4{background:#d97706} .t5{background:#7c3aed} .t6{background:#dc2626} .t7{background:#0891b2} .t8{background:#ea580c} .t9{background:#0284c7} .t10{background:#4f46e5} .t11{background:#0d9488} .t12{background:#3b82f6} .t13{background:#0284c7} .t14{background:#d97706} .t15{background:#b45309}
+  .t3{background:#059669} .t4{background:#d97706} .t5{background:#7c3aed} .t6{background:#dc2626} .t7{background:#0891b2} .t8{background:#ea580c} .t9{background:#0284c7} .t10{background:#4f46e5} .t11{background:#0d9488} .t12{background:#3b82f6} .t13{background:#0284c7} .t14{background:#d97706} .t15{background:#b45309} .t16{background:#15803d}
   .player{position:relative;width:100%;max-width:200px;margin:10px auto;aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden}
   .player.wide{max-width:100%;aspect-ratio:16/9}
   .player iframe,.player div{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -68,6 +68,7 @@
   .p13 button.on{background:#0284c7;border-color:#0284c7}
   .p14 button.on{background:#d97706;border-color:#d97706}
   .p15 button.on{background:#b45309;border-color:#b45309}
+  .p16 button.on{background:#15803d;border-color:#15803d}
   .btns button{font-size:.82rem;padding:6px 8px}
   .yt-link{display:block;text-align:center;margin-top:10px;font-size:.88rem;color:var(--accent);text-decoration:none}
   .yt-link:hover{text-decoration:underline}
@@ -86,6 +87,7 @@
   .p13 .text{border-left-color:#0284c7}
   .p14 .text{border-left-color:#d97706}
   .p15 .text{border-left-color:#b45309}
+  .p16 .text{border-left-color:#15803d}
   .text.show{display:block}
   .text p{margin:4px 0;font-size:1.02rem}
   .text em{color:var(--muted);font-size:.88rem}
@@ -173,6 +175,10 @@
       <a class="toc-item" href="#sec-heure2">
         <span class="tag t15">V15</span>
         <div class="info"><b>Alıştırma · Quelle heure est-il ?</b><small>Saatler</small></div>
+      </a>
+      <a class="toc-item" href="#sec-repas">
+        <span class="tag t16">V16</span>
+        <div class="info"><b>À table ! · Prendre & Boire</b><small>Yeme ve içme</small></div>
       </a>
     </div>
   </div>
@@ -481,6 +487,29 @@
       </div>
     </section>
 
+  <!-- YENİ BÖLÜM: YEME VE İÇME -->
+  <h2 class="theme" style="margin:28px 0 6px;font-size:1.2rem;color:#15803d">🍽️ À table ! · Yeme ve içme (Prendre & Boire)</h2>
+    <section class="card p16" id="sec-repas">
+      <span class="tag t16">Video 16</span>
+      <h2>À table ! · Prendre & Boire</h2>
+      <div class="player wide"><div id="player-repas"></div></div>
+      <div class="btns">
+        <button data-p="repas" data-act="replay">↺ Baştan izle</button>
+        <button data-p="repas" data-act="slow">🐢 Yavaş (0.5x)</button>
+        <button data-p="repas" data-act="loop">🔁 Tekrar modu</button>
+        <button data-p="repas" data-act="text">📝 Metni göster</button>
+      </div>
+      <div class="text" id="text-repas">
+        <p>Tu prends quoi ?</p>
+        <p>Je prends du pain.</p>
+        <p>Moi, de la confiture.</p>
+        <p>Qu'est-ce que tu bois ?</p>
+        <p>Je bois de l'eau.</p>
+        <p>Moi, du jus d'orange.</p>
+        <em>Metni videoyla birlikte yüksek sesle söyle.</em>
+      </div>
+    </section>
+
   </div>
 
   <p class="note">İpucu: "Tekrar modu" açıkken video bitince kendiliğinden yeniden başlar.</p>
@@ -503,10 +532,11 @@
     maison: "v2kZJieyY8Y",
     meteo: "upAHEpSYv-g",
     heure1: "Qneuhlilc2g",
-    heure2: "kBaFQHxSHEA"
+    heure2: "kBaFQHxSHEA",
+    repas: "MJluwOs8l9U"
   };
   var players = {};
-  var loops = { mehmet:false, ipek:false, aimer1:false, aimer2:false, sport:false, resto:false, shopping:false, ulasim:false, vacances:false, sante:false, weekend:false, maison:false, meteo:false, heure1:false, heure2:false };
+  var loops = { mehmet:false, ipek:false, aimer1:false, aimer2:false, sport:false, resto:false, shopping:false, ulasim:false, vacances:false, sante:false, weekend:false, maison:false, meteo:false, heure1:false, heure2:false, repas:false };
 
   // YouTube IFrame API
   var tag = document.createElement("script");
