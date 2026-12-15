@@ -15,7 +15,7 @@
   html{scroll-behavior:smooth}
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-  .wrap{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+  .wrap{max-width:1140px;margin:0 auto;padding:20px 16px 48px}
   .back{display:inline-block;margin-bottom:12px;color:var(--accent);text-decoration:none;font-size:.95rem}
   .page-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:22px}
   .header-text{flex:1 1 0;min-width:0}
@@ -38,11 +38,11 @@
   .toc-item .tag{margin-bottom:0;flex-shrink:0;font-size:.7rem;padding:1px 8px}
   .toc-item .info b{display:block;font-size:.88rem}
   .toc-item .info small{color:var(--muted);font-size:.78rem}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  @media (max-width:900px){ .grid{grid-template-columns:repeat(2,1fr)} }
-  @media (max-width:560px){ .grid{grid-template-columns:1fr} }
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+  @media (max-width:1024px){ .grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:768px){ .grid{grid-template-columns:1fr} }
   .theme{grid-column:1 / -1}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column}
   .card h2{margin:0 0 2px;font-size:1.15rem}
   .tag{display:inline-block;font-size:.78rem;font-weight:600;color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
   .t1{background:var(--accent)} .t2{background:var(--accent2)}
