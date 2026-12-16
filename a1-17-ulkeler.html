@@ -38,6 +38,47 @@
 #cummsj{margin:8px 0 0;font-weight:700}
 .nav{display:flex;justify-content:space-between;margin-top:28px;gap:10px;flex-wrap:wrap}
 .nav a{color:var(--lac);font-weight:700}
+.match-wrap{background:#f7f8fd;border:2px solid #d5dbf0;border-radius:14px;padding:14px;margin:14px 0}
+.match-columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.match-col h3{font-size:1rem;color:var(--lac);text-align:center;margin:4px 0 8px}
+.match-item{width:100%;min-height:48px;margin:5px 0;padding:9px 8px;border:2px solid #c7cfe9;border-radius:10px;background:#fff;font:600 1rem inherit;cursor:pointer;color:#1a1a2e}
+.match-item:focus-visible{outline:3px solid var(--alt)}
+.match-item.selected{background:#fff3cc;border-color:var(--alt)}
+.match-item.visual-choice{display:flex;align-items:center;justify-content:flex-start;gap:10px;text-align:left}
+.match-item.visual-choice .match-emoji{font-size:1.5rem;line-height:1.1;min-width:32px;text-align:center}
+.match-item.matched{background:#dff5e3;border-color:#2e9e4f;color:#246b37;cursor:default}
+.match-item.wrong{background:#fde3e3;border-color:var(--kir)}
+.match-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+#match-msg{font-weight:700;color:var(--lac);min-height:26px;margin:8px 0 0}
+@media(max-width:420px){.match-columns{gap:7px}.match-item{font-size:.9rem;padding:8px 5px}}
+#ws-targets{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ws-t{padding:5px 12px;border-radius:999px;background:#e8f1ff;border:1.5px solid var(--lac);font-weight:700;color:var(--lac);font-size:14px;text-align:center;font-family:inherit;cursor:default}
+.ws-t.hint{background:#fff6cf;border-color:#d4a017;color:#7a5d00}
+.ws-t.done{background:#e6f7ec;border-color:#2e9e4f;color:#1e8449;cursor:pointer}
+#ws-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:440px;margin:12px auto;user-select:none;-webkit-user-select:none;touch-action:none}
+.ws-c{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#f7f9fc;border:1px solid #c9d3ea;border-radius:6px;font-weight:700;font-size:clamp(14px,4.4vw,20px);color:#2c3e50;cursor:pointer}
+.ws-c.sel{background:#ffe066;border-color:#d4a017}
+.ws-c.f0{background:#ffd6d6;border-color:#e74c3c}
+.ws-c.f1{background:#d6e6ff;border-color:#002395}
+.ws-c.f2{background:#d9f5e3;border-color:#27ae60}
+.ws-c.f3{background:#fff0b3;border-color:#d4a017}
+.ws-c.f4{background:#ead9ff;border-color:#8e44ad}
+.ws-c.f5{background:#ffe0c2;border-color:#e67e22}
+#ws-msg{min-height:24px;text-align:center;font-size:14px;font-weight:700;color:var(--lac);margin:4px 0 8px}
+.ws-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ws-btns button{padding:9px 16px;border-radius:10px;border:2px solid var(--lac);background:#fff;color:var(--lac);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.ws-btns button:hover{background:#eef1fb}
+.id-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:12px 0}
+.id-card{background:#fff;border:2px solid #c7cfe9;border-radius:14px;padding:14px}
+.id-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid #eef1fb}
+.id-head b{font-size:1.1rem;color:var(--lac)}
+.id-field{margin:8px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.95rem}
+.id-field label{font-weight:700;color:#333}
+.id-field select{flex:1;max-width:165px;padding:7px 8px;border:2px solid #c7cfe9;border-radius:8px;font:inherit;background:#fff;color:#1a1a2e}
+.id-field select.ok{background:#dff5e3;border-color:#2e9e4f}
+.id-field select.no{background:#fde3e3;border-color:var(--kir)}
+.id-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+#id-msg{font-weight:700;color:var(--lac);margin:8px 0 0;min-height:24px}
 </style>
 </head>
 <body>
@@ -90,7 +131,37 @@
   <p id="cummsj"></p>
 </div>
 
-<h2>7. Etkinlik</h2>
+<h2>7. Eşleştirme oyunu</h2>
+<div class="match-wrap" aria-label="Ülke ve milliyet eşleştirme oyunu">
+  <p style="margin:0 0 10px"><b>🎯 Eşleştirme:</b> Önce Fransızca ifadeye, sonra Türkçe karşılığına dokunun.</p>
+  <div class="match-columns">
+    <div class="match-col"><h3>Français 🇫🇷</h3><div id="match-fr"></div></div>
+    <div class="match-col"><h3>Türkçe 🇹🇷</h3><div id="match-tr"></div></div>
+  </div>
+  <div class="match-actions">
+    <button class="say" type="button" id="match-new">🔄 Yeni eşleştirme</button>
+    <span id="match-score" aria-live="polite">0 / 6 eşleşti</span>
+  </div>
+  <div id="match-msg" aria-live="polite"></div>
+</div>
+
+<h2>8. Sözcük avı: Ülkeler ve Sayılar</h2>
+<p>Tablodaki gizli Fransızca sözcükleri bulun (yalnızca <b>soldan sağa →</b> ve <b>yukarıdan aşağıya ↓</b>). İlk harfe basıp son harfe sürükleyin ya da önce ilk, sonra son harfe dokunun.</p>
+<div id="ws-targets"></div>
+<div id="ws-grid"></div>
+<div id="ws-msg"></div>
+<div class="ws-btns"><button type="button" id="ws-new">🔄 Yeni oyun</button><button type="button" id="ws-hint">💡 Sözcükleri göster</button></div>
+
+<h2>9. Kimlik kartı · Dinle ve doldur</h2>
+<p>Ekranda yazılı metin yok! Her karttaki <b>🔊 Dinle</b> butonuna basıp tanıtımı dinleyin, duyduğunuz bilgilere göre 4 kimlik kartını doldurun. Her yeni oyunda havuzdan farklı kişiler gelir.</p>
+<div class="id-grid" id="id-grid"></div>
+<div class="id-actions">
+  <button class="say" type="button" id="id-check">✔ Kontrol et</button>
+  <button class="say" type="button" id="id-new" style="background:#666">🔄 Yeni 4 kart</button>
+</div>
+<p id="id-msg" aria-live="polite"></p>
+
+<h2>10. Etkinlik</h2>
 <p><small>Ses çalmazsa cihazınızda Fransızca ses yüklü olmayabilir; farklı bir tarayıcıyı deneyin.</small></p>
 <div id="quiz"></div>
 <p class="sonuc" id="skor"></p>
@@ -206,6 +277,136 @@ Q.forEach(function(s,i){var d=document.createElement("div");d.className="q";ds.p
    if(ds[i+1]){ds[i+1].hidden=false;setTimeout(function(){ds[i+1].scrollIntoView({behavior:"smooth",block:"nearest"})},400)}
    if(cevap==Q.length)document.getElementById("skor").textContent="Sonuç: "+puan+" / "+Q.length+(puan==Q.length?" 🎉 Çok güzel!":" · Kartları tekrar dinleyip yeniden deneyin.")};
   bs.push(b);d.appendChild(b)});box.appendChild(d)});
+/* Eşleştirme oyunu */
+(function(){
+ var havuz=[
+  {fr:'la Türkiye',tr:'Türkiye',em:'🇹🇷'},
+  {fr:'la France',tr:'Fransa',em:'🇫🇷'},
+  {fr:"l'Allemagne",tr:'Almanya',em:'🇩🇪'},
+  {fr:"l'Espagne",tr:'İspanya',em:'🇪🇸'},
+  {fr:"l'Italie",tr:'İtalya',em:'🇮🇹'},
+  {fr:"l'Angleterre",tr:'İngiltere',em:'🇬🇧'},
+  {fr:'le Canada',tr:'Kanada',em:'🇨🇦'},
+  {fr:'turc / turque',tr:'Türk',em:'🗣️'},
+  {fr:'français / française',tr:'Fransız',em:'🗣️'},
+  {fr:'italien / italienne',tr:'İtalyan',em:'🗣️'}
+ ];
+ var frEl=document.getElementById('match-fr'),trEl=document.getElementById('match-tr'),msg=document.getElementById('match-msg'),score=document.getElementById('match-score'),btnNew=document.getElementById('match-new');
+ if(!frEl||!trEl)return;
+ var selected=null,matched=0,locked=false,round=[];
+ function yeniOyun(){
+  selected=null;matched=0;locked=false;
+  round=karistir(havuz).slice(0,6);
+  var fr=karistir(round),tr=karistir(round);
+  frEl.innerHTML='';trEl.innerHTML='';
+  fr.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='match-item';b.textContent=x.fr;b.dataset.key=x.fr;
+   b.onclick=function(){if(locked||b.classList.contains('matched'))return;frEl.querySelectorAll('.match-item').forEach(function(e){e.classList.remove('selected')});selected=b;b.classList.add('selected');konus(x.fr);msg.textContent='Şimdi Türkçe karşılığını seçin.';};
+   frEl.appendChild(b);});
+  tr.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='match-item visual-choice';b.innerHTML='<span class="match-emoji" aria-hidden="true">'+x.em+'</span><span>'+x.tr+'</span>';b.dataset.key=x.fr;
+   b.onclick=function(){if(locked||b.classList.contains('matched'))return;if(!selected){msg.textContent='Önce Fransızca bir kart seçin.';return;}
+    if(selected.dataset.key===b.dataset.key){selected.classList.remove('selected');selected.classList.add('matched');b.classList.add('matched');selected.disabled=true;b.disabled=true;selected=null;matched++;score.textContent=matched+' / '+round.length+' eşleşti';msg.textContent=matched===round.length?'🎉 Harika! Tüm eşleştirmeleri tamamladınız.':'✅ Doğru eşleşme!';}
+    else{locked=true;b.classList.add('wrong');selected.classList.add('wrong');msg.textContent='❌ Eşleşmedi, tekrar deneyin.';setTimeout(function(){b.classList.remove('wrong');if(selected)selected.classList.remove('wrong','selected');selected=null;locked=false;msg.textContent='Devam edin.';},600);}
+   };trEl.appendChild(b);});
+  score.textContent='0 / '+round.length+' eşleşti';msg.textContent='Haydi başlayalım!';
+ }
+ if(btnNew)btnNew.onclick=yeniOyun;yeniOyun();
+})();
+
+/* Sözcük avı */
+(function(){
+ var W=[['Fransa','France','FRANCE'],['İtalya','Italie','ITALIE'],['İspanya','Espagne','ESPAGNE'],['Kanada','Canada','CANADA'],['Türk','turc','TURC'],['11','onze','ONZE'],['12','douze','DOUZE'],['15','quinze','QUINZE'],['20','vingt','VINGT']];
+ var N=10,A='ABCDEFGHIJKLMNOPQRSTUVWXYZ',g,found,hint=false,start=null,pending=null,dragging=false,path=[];
+ var gridEl=document.getElementById('ws-grid'),tEl=document.getElementById('ws-targets'),mEl=document.getElementById('ws-msg');
+ if(!gridEl)return;
+ function rnd(n){return Math.floor(Math.random()*n)}
+ function make(){
+  for(var tr=0;tr<300;tr++){
+   var b=[],r,c,i;for(r=0;r<N;r++){b[r]=[];for(c=0;c<N;c++)b[r][c]='';}
+   var order=W.slice().sort(function(x,y){return y[2].length-x[2].length||Math.random()-.5}),ok=true;
+   for(i=0;i<order.length&&ok;i++){var w=order[i][2],L=w.length,done=false;
+    for(var t=0;t<400&&!done;t++){var down=rnd(2);r=rnd(down?N-L+1:N);c=rnd(down?N:N-L+1);var fit=true,k;
+     for(k=0;k<L;k++){var rr=r+(down?k:0),cc=c+(down?0:k);if(b[rr][cc]!==''&&b[rr][cc]!==w[k]){fit=false;break}}
+     if(fit){for(k=0;k<L;k++)b[r+(down?k:0)][c+(down?0:k)]=w[k];done=true}}
+    if(!done)ok=false;}
+   if(ok){for(r=0;r<N;r++)for(c=0;c<N;c++)if(b[r][c]==='')b[r][c]=A.charAt(rnd(26));return b}
+  }
+ }
+ function count(){var n=0;for(var k in found)n++;return n}
+ function chips(){var h='';for(var i=0;i<W.length;i++){var f=found[W[i][2]],cl='ws-t'+(f!==undefined?' done':(hint?' hint':''));h+='<button type="button" class="'+cl+'" data-i="'+i+'">'+W[i][0]+' → '+((f!==undefined||hint)?W[i][1]:'?')+(f!==undefined?' ✓':'')+'</button>'}tEl.innerHTML=h;}
+ function draw(){var h='';for(var r=0;r<N;r++)for(var c=0;c<N;c++)h+='<div class="ws-c" data-r="'+r+'" data-c="'+c+'">'+g[r][c]+'</div>';gridEl.innerHTML=h;}
+ function cellAt(r,c){return gridEl.children[r*N+c]}
+ function clearSel(){gridEl.querySelectorAll('.sel').forEach(function(e){e.classList.remove('sel')})}
+ function calc(s,e){var dr=e[0]-s[0],dc=e[1]-s[1],p=[],k;if(Math.abs(dc)>=Math.abs(dr)){if(dc<0)return [s];for(k=0;k<=dc;k++)p.push([s[0],s[1]+k])}else{if(dr<0)return [s];for(k=0;k<=dr;k++)p.push([s[0]+k,s[1]])}return p;}
+ function paint(e){clearSel();path=calc(start,e);for(var i=0;i<path.length;i++)cellAt(path[i][0],path[i][1]).classList.add('sel');}
+ function finish(){var w='',i;for(i=0;i<path.length;i++)w+=g[path[i][0]][path[i][1]];var idx=-1;for(i=0;i<W.length;i++)if(W[i][2]===w)idx=i;clearSel();
+  if(path.length>1&&idx>=0&&found[w]===undefined){var n=count();found[w]=n;for(i=0;i<path.length;i++)cellAt(path[i][0],path[i][1]).classList.add('f'+(n%6));konus(W[idx][1]);mEl.textContent='✔ '+W[idx][0]+' = '+W[idx][1]+' ('+count()+'/'+W.length+')';chips();if(count()===W.length)mEl.textContent='🎉 Bravo! Tüm sözcükleri buldunuz ('+W.length+'/'+W.length+').';}
+  else if(path.length>1){mEl.textContent=(idx>=0&&found[w]!==undefined)?'Bu sözcüğü zaten buldunuz.':'Listede yok, tekrar deneyin.';}
+  path=[];}
+ function cellFrom(e){var el=document.elementFromPoint(e.clientX,e.clientY);return(el&&el.classList&&el.classList.contains('ws-c'))?el:null}
+ gridEl.addEventListener('pointerdown',function(e){var c=cellFrom(e);if(!c)return;e.preventDefault();var p=[+c.getAttribute('data-r'),+c.getAttribute('data-c')];if(pending){start=pending;pending=null;paint(p);finish();return}dragging=true;start=p;paint(p);try{gridEl.setPointerCapture(e.pointerId)}catch(x){}});
+ gridEl.addEventListener('pointermove',function(e){if(!dragging)return;var c=cellFrom(e);if(c)paint([+c.getAttribute('data-r'),+c.getAttribute('data-c')])});
+ function up(){if(!dragging)return;dragging=false;if(path.length<=1){pending=start;clearSel();cellAt(start[0],start[1]).classList.add('sel');path=[];return}finish()}
+ gridEl.addEventListener('pointerup',up);
+ gridEl.addEventListener('pointercancel',function(){dragging=false;pending=null;path=[];clearSel()});
+ tEl.addEventListener('click',function(e){var b=e.target.closest('.ws-t');if(!b)return;var i=+b.getAttribute('data-i');if(found[W[i][2]]!==undefined)konus(W[i][1]);});
+ function newGame(){g=make();found={};start=null;pending=null;dragging=false;path=[];draw();chips();mEl.textContent='';}
+ document.getElementById('ws-new').onclick=newGame;
+ document.getElementById('ws-hint').onclick=function(){hint=!hint;this.textContent=hint?'🙈 Sözcükleri gizle':'💡 Sözcükleri göster';chips();};
+ newGame();
+})();
+
+/* Kimlik kartı: Dinle ve doldur (4 kart) */
+(function(){
+ var KISILER=[
+  {ad:'Lucas',em:'🧑',ulke:'Fransa',milliyet:'Fransız',yas:'12',say:"Bonjour ! Je m'appelle Lucas. J'ai douze ans. Je viens de France, je suis français."},
+  {ad:'Sofia',em:'👩',ulke:'İtalya',milliyet:'İtalyan',yas:'14',say:"Salut ! Je m'appelle Sofia. J'ai quatorze ans. Je viens d'Italie, je suis italienne."},
+  {ad:'İpek',em:'👧',ulke:'Türkiye',milliyet:'Türk',yas:'11',say:"Bonjour ! Je m'appelle Ipek. J'ai onze ans. Je viens de Türkiye, je suis turque."},
+  {ad:'Mehmet',em:'👦',ulke:'Türkiye',milliyet:'Türk',yas:'13',say:"Salut ! Je m'appelle Mehmet. J'ai treize ans. Je viens de Türkiye, je suis turc."},
+  {ad:'Carlos',em:'🧑',ulke:'İspanya',milliyet:'İspanyol',yas:'15',say:"Bonjour ! Je m'appelle Carlos. J'ai quinze ans. Je viens d'Espagne, je suis espagnol."},
+  {ad:'Clara',em:'👩',ulke:'Almanya',milliyet:'Alman',yas:'16',say:"Salut ! Je m'appelle Clara. J'ai seize ans. Je viens d'Allemagne, je suis allemande."},
+  {ad:'Noah',em:'🧑',ulke:'Kanada',milliyet:'Kanadalı',yas:'17',say:"Bonjour ! Je m'appelle Noah. J'ai dix-sept ans. Je viens du Canada, je suis canadien."},
+  {ad:'Emma',em:'👩',ulke:'İngiltere',milliyet:'İngiliz',yas:'18',say:"Salut ! Je m'appelle Emma. J'ai dix-huit ans. Je viens d'Angleterre, je suis anglaise."},
+  {ad:'Matteo',em:'🧑',ulke:'İtalya',milliyet:'İtalyan',yas:'10',say:"Bonjour ! Je m'appelle Matteo. J'ai dix ans. Je viens d'Italie, je suis italien."},
+  {ad:'Léa',em:'👩',ulke:'Fransa',milliyet:'Fransız',yas:'19',say:"Salut ! Je m'appelle Léa. J'ai dix-neuf ans. Je viens de France, je suis française."},
+  {ad:'Lukas',em:'🧑',ulke:'Almanya',milliyet:'Alman',yas:'20',say:"Bonjour ! Je m'appelle Lukas. J'ai vingt ans. Je viens d'Allemagne, je suis allemand."},
+  {ad:'Elena',em:'👩',ulke:'İspanya',milliyet:'İspanyol',yas:'12',say:"Salut ! Je m'appelle Elena. J'ai douze ans. Je viens d'Espagne, je suis espagnole."}
+ ];
+ var ULKELER=['Türkiye','Fransa','Almanya','İspanya','İtalya','İngiltere','Kanada'];
+ var MILLIYETLER=['Türk','Fransız','Alman','İspanyol','İtalyan','İngiliz','Kanadalı'];
+ var YASLAR=['10','11','12','13','14','15','16','17','18','19','20'];
+ var grid=document.getElementById('id-grid'),msg=document.getElementById('id-msg');
+ if(!grid)return;
+ var secilen=[];
+ function secenek(liste,bas){return '<option value="">'+bas+'</option>'+liste.map(function(v){return '<option value="'+v+'">'+v+'</option>'}).join('')}
+ function yeniKartlar(){
+  secilen=karistir(KISILER).slice(0,4);
+  grid.innerHTML='';msg.textContent='';
+  secilen.forEach(function(k,idx){
+   var d=document.createElement('div');d.className='id-card';
+   d.innerHTML='<div class="id-head"><span>'+k.em+' <b>'+k.ad+'</b></span><button type="button" class="say" data-i="'+idx+'">🔊 Dinle</button></div>'+
+    '<div class="id-field"><label for="idu'+idx+'">Ülke:</label><select id="idu'+idx+'">'+secenek(ULKELER,'Seçiniz…')+'</select></div>'+
+    '<div class="id-field"><label for="idm'+idx+'">Milliyet:</label><select id="idm'+idx+'">'+secenek(MILLIYETLER,'Seçiniz…')+'</select></div>'+
+    '<div class="id-field"><label for="idy'+idx+'">Yaş:</label><select id="idy'+idx+'">'+secenek(YASLAR,'Seçiniz…')+'</select></div>';
+   d.querySelector('button').onclick=function(){konus(k.say)};
+   grid.appendChild(d);
+  });
+ }
+ document.getElementById('id-check').onclick=function(){
+  var dogru=0,toplam=secilen.length*3;
+  secilen.forEach(function(k,idx){
+   [['idu'+idx,k.ulke],['idm'+idx,k.milliyet],['idy'+idx,k.yas]].forEach(function(p){
+    var el=document.getElementById(p[0]);
+    el.classList.remove('ok','no');
+    if(el.value===p[1]){el.classList.add('ok');dogru++}
+    else el.classList.add('no');
+   });
+  });
+  msg.textContent=dogru===toplam?'🎉 Tebrikler! 4 kimlik kartının tamamını doğru doldurdunuz ('+dogru+'/'+toplam+').':'Sonuç: '+dogru+' / '+toplam+' doğru. Kırmızı kutuları tekrar dinleyip düzeltin.';
+ };
+ document.getElementById('id-new').onclick=yeniKartlar;
+ yeniKartlar();
+})();
+
 if(window.speechSynthesis)speechSynthesis.getVoices();
 </script>
 </body>
